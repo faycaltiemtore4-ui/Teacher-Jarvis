@@ -1,0 +1,152 @@
+[
+  {
+    "day": 1,
+    "phaseLabel": "Niveau 1 · Consolider",
+    "level": 1,
+    "theme": "Present simple & daily lab routine",
+    "objectives": ["Parler de sa routine quotidienne et technique au présent simple"],
+    "model": {
+      "text": "Every morning I turn on my laptop and check the IoT dashboard. My sensor measures room temperature and sends a message every minute.",
+      "translationFr": "Chaque matin, j'allume mon ordinateur portable et je vérifie le tableau de bord IoT. Mon capteur mesure la température de la pièce et envoie un message chaque minute."
+    },
+    "exercises": [
+      { "id": "d1-1", "type": "choice", "promptFr": "Choisis la forme correcte du verbe au présent simple.", "q": "The sensor ___ data every ten seconds.", "options": ["send", "sends", "sending"], "answer": "sends", "rule": "À la 3e personne (it/sensor), le présent simple prend -s.", "tag": "present-simple" },
+      { "id": "d1-2", "type": "fill", "promptFr": "Complète la phrase avec le verbe correct.", "q": "Every morning I ___ (check) the battery level before class.", "answer": "check", "rule": "Avec 'I', le présent simple reste à la base verbale.", "tag": "present-simple" },
+      { "id": "d1-3", "type": "order", "promptFr": "Remets les mots dans l'ordre.", "q": "Forme une phrase naturelle.", "words": ["always", "I", "test", "my", "circuit", "first"], "answer": "I always test my circuit first", "rule": "L'adverbe 'always' se place avant le verbe principal.", "tag": "word-order" },
+      { "id": "d1-4", "type": "listen", "promptFr": "Écoute la phrase et choisis ce que fait l'ingénieur.", "q": "What does he check every morning?", "audioText": "Every morning I check the voltage on the main board before writing code.", "options": ["The voltage on the main board", "The weather forecast", "His train ticket"], "answer": "The voltage on the main board", "rule": "Repère le nom concret après 'check' : voltage.", "tag": "listening" },
+      { "id": "d1-5", "type": "translate", "promptFr": "Traduis en anglais :", "q": "Mon ordinateur démarre rapidement chaque matin.", "answer": "My laptop starts quickly every morning.", "acceptedAnswers": ["my laptop starts fast every morning", "my computer starts quickly every morning", "my computer starts fast every morning"], "rule": "Sujet + verbe(-s) + manière + temps.", "tag": "present-simple" },
+      { "id": "d1-6", "type": "speak", "promptFr": "Répète cette phrase à voix haute :", "q": "Every day I build and test a small module.", "answer": "Every day I build and test a small module.", "rule": "Prononce clairement 'every day' et 'small module'.", "tag": "pronunciation" }
+    ],
+    "production": {
+      "promptFr": "Écris 2 phrases en anglais sur ce que tu fais chaque matin au labo ou pour étudier.",
+      "promptEn": "Write 2 sentences about your morning study or lab routine.",
+      "mustUseWords": ["check", "every"]
+    },
+    "vocabIds": ["w004", "w005", "w008"]
+  },
+  {
+    "day": 2,
+    "phaseLabel": "Niveau 1 · Consolider",
+    "level": 1,
+    "theme": "Past simple – irregular verbs (went, made, saw)",
+    "objectives": ["Utiliser went, made, saw, took sans faute au passé simple"],
+    "model": {
+      "text": "Yesterday I went to the electronics lab and made a small LED circuit. I saw a loose wire, so I fixed it right away.",
+      "translationFr": "Hier, je suis allé au labo d'électronique et j'ai fabriqué un petit circuit LED. J'ai vu un fil desserré, donc je l'ai réparé tout de suite."
+    },
+    "exercises": [
+      { "id": "d2-1", "type": "choice", "promptFr": "Choisis le passé simple irrégulier correct.", "q": "Yesterday I ___ to the campus workshop.", "options": ["go", "went", "gone"], "answer": "went", "rule": "Le passé simple de 'go' est 'went'.", "tag": "past-irregular" },
+      { "id": "d2-2", "type": "fill", "promptFr": "Mets le verbe entre parenthèses au passé simple.", "q": "Last night we ___ (make) a clean prototype on a breadboard.", "answer": "made", "rule": "Le passé simple de 'make' est 'made' (pas 'maked').", "tag": "past-irregular" },
+      { "id": "d2-3", "type": "order", "promptFr": "Remets les mots dans l'ordre.", "q": "Construis la phrase au passé.", "words": ["saw", "I", "an", "error", "in", "the", "logs"], "answer": "I saw an error in the logs", "rule": "'saw' est le passé simple de 'see'.", "tag": "past-irregular" },
+      { "id": "d2-4", "type": "listen", "promptFr": "Écoute puis choisis l'action réalisée hier.", "q": "What did she take to the meeting?", "audioText": "She took the new antenna prototype to the team meeting.", "options": ["The new antenna prototype", "A broken laptop", "Three resistors"], "answer": "The new antenna prototype", "rule": "'took' est le passé simple de 'take'.", "tag": "past-irregular" },
+      { "id": "d2-5", "type": "translate", "promptFr": "Traduis en anglais :", "q": "Hier, j'ai pris le train et j'ai fabriqué un capteur.", "answer": "Yesterday I took the train and made a sensor.", "acceptedAnswers": ["yesterday i took the train and i made a sensor"], "rule": "take → took, make → made au passé.", "tag": "past-irregular" },
+      { "id": "d2-6", "type": "speak", "promptFr": "Répète à voix haute :", "q": "Yesterday I went to the lab and made a circuit.", "answer": "Yesterday I went to the lab and made a circuit.", "rule": "Articule bien 'went' et 'made'.", "tag": "pronunciation" }
+    ],
+    "production": {
+      "promptFr": "Raconte en 2 phrases ce que tu as fait hier avec 'went' et 'made'.",
+      "promptEn": "Write 2 sentences about what you did yesterday.",
+      "mustUseWords": ["went", "made"]
+    },
+    "vocabIds": ["w003", "w006", "w021"]
+  },
+  {
+    "day": 3,
+    "phaseLabel": "Niveau 1 · Consolider",
+    "level": 1,
+    "theme": "Questions au présent et au passé (do / did)",
+    "objectives": ["Poser des questions claires avec Do/Does et Did + base verbale"],
+    "model": {
+      "text": "Did you measure the resistor before soldering? Yes, I did, and it showed ten kilo-ohms.",
+      "translationFr": "As-tu mesuré la résistance avant de souder ? Oui, et elle affichait dix kilo-ohms."
+    },
+    "exercises": [
+      { "id": "d3-1", "type": "choice", "promptFr": "Choisis la question correcte au passé.", "q": "___ the battery voltage yesterday?", "options": ["Did you checked", "Did you check", "Checked you"], "answer": "Did you check", "rule": "Après 'Did', le verbe reste toujours à la base verbale (check).", "tag": "past-questions" },
+      { "id": "d3-2", "type": "fill", "promptFr": "Complète la question avec l'auxiliaire juste.", "q": "___ your gateway support 868 MHz?", "answer": "Does", "rule": "Avec un sujet singulier (your gateway) au présent, on utilise 'Does'.", "tag": "present-questions" },
+      { "id": "d3-3", "type": "order", "promptFr": "Remets les mots dans l'ordre.", "q": "Pose la question.", "words": ["did", "Where", "you", "buy", "that", "board"], "answer": "Where did you buy that board", "rule": "Mot interrogatif + did + sujet + base verbale.", "tag": "past-questions" },
+      { "id": "d3-4", "type": "listen", "promptFr": "Écoute la question et choisis le bon thème.", "q": "What does the speaker want to know?", "audioText": "How long did the battery last during the night test?", "options": ["La durée de la batterie", "Le prix de la batterie", "La couleur du boîtier"], "answer": "La durée de la batterie", "rule": "'How long' demande une durée.", "tag": "listening" },
+      { "id": "d3-5", "type": "translate", "promptFr": "Traduis en anglais :", "q": "As-tu testé le signal hier soir ?", "answer": "Did you test the signal last night?", "acceptedAnswers": ["did you test the signal yesterday evening"], "rule": "Did + sujet + base verbale.", "tag": "past-questions" },
+      { "id": "d3-6", "type": "speak", "promptFr": "Pose cette question à voix haute :", "q": "Did you check the power switch?", "answer": "Did you check the power switch?", "rule": "Intonation montante à la fin des questions fermées.", "tag": "pronunciation" }
+    ],
+    "production": {
+      "promptFr": "Écris 2 questions en anglais que tu pourrais poser à un collègue sur son projet (commence au moins une par 'Did').",
+      "promptEn": "Ask 2 questions to a teammate about their project.",
+      "mustUseWords": ["did"]
+    },
+    "vocabIds": ["w001", "w002", "w007"]
+  },
+  {
+    "day": 31,
+    "phaseLabel": "Niveau 2 · Cap B1",
+    "level": 2,
+    "theme": "Conditionnel 1 (If + présent, will + base)",
+    "objectives": ["Exprimer des conséquences techniques probables sans mettre 'will' après 'if'"],
+    "model": {
+      "text": "If the signal drops below minus 100 dBm, the node will switch to a backup channel. If we move the antenna higher, reception will improve immediately.",
+      "translationFr": "Si le signal passe sous -100 dBm, le nœud basculera sur un canal de secours. Si nous plaçons l'antenne plus haut, la réception s'améliorera aussitôt."
+    },
+    "exercises": [
+      { "id": "d31-1", "type": "choice", "promptFr": "Choisis la forme correcte après 'If'.", "q": "If the battery ___ low, the device will enter sleep mode.", "options": ["gets", "will get", "got"], "answer": "gets", "rule": "Jamais de 'will' dans la proposition introduite par 'if'.", "tag": "conditional-1" },
+      { "id": "d31-2", "type": "fill", "promptFr": "Complète la conséquence.", "q": "If you add a 10k resistor, the LED ___ (last) much longer.", "answer": "will last", "rule": "La proposition principale utilise 'will + verbe'.", "tag": "conditional-1" },
+      { "id": "d31-3", "type": "order", "promptFr": "Remets les mots dans l'ordre.", "q": "Construis la phrase conditionnelle.", "words": ["If", "we", "update", "now", "we", "will", "avoid", "errors"], "answer": "If we update now we will avoid errors", "rule": "If + présent, sujet + will + base.", "tag": "conditional-1" },
+      { "id": "d31-4", "type": "listen", "promptFr": "Écoute la règle technique.", "q": "What will happen if packet loss rises?", "audioText": "If packet loss rises above five percent, the gateway will send an alert.", "options": ["La passerelle enverra une alerte", "La passerelle s'éteindra", "Le capteur changera de pile"], "answer": "La passerelle enverra une alerte", "rule": "Repère le résultat après la virgule.", "tag": "conditional-1" },
+      { "id": "d31-5", "type": "translate", "promptFr": "Traduis en anglais :", "q": "Si tu vérifies le câble, tu trouveras la panne.", "answer": "If you check the cable, you will find the fault.", "acceptedAnswers": ["if you check the wire you will find the problem", "if you check the cable you will find the problem"], "rule": "If + présent (check), will + base (will find).", "tag": "conditional-1" },
+      { "id": "d31-6", "type": "speak", "promptFr": "Répète avec fluidité :", "q": "If the network is slow, we will reduce the payload.", "answer": "If the network is slow, we will reduce the payload.", "rule": "Enchaîne clairement 'is slow' et 'will reduce'.", "tag": "pronunciation" }
+    ],
+    "production": {
+      "promptFr": "Écris 2 phrases au conditionnel 1 sur un test IoT ou ta journée de demain.",
+      "promptEn": "Write 2 first-conditional sentences about tomorrow or a project test.",
+      "mustUseWords": ["if", "will"]
+    },
+    "vocabIds": ["w011", "w012", "w024"]
+  },
+  {
+    "day": 35,
+    "phaseLabel": "Niveau 2 · Cap B1",
+    "level": 2,
+    "theme": "Questions indirectes & politesse (Could you tell me...)",
+    "objectives": ["Formuler des questions indirectes sans inverser le verbe"],
+    "model": {
+      "text": "Could you tell me where the MQTT broker is running? I also wonder why the latency increased after the update.",
+      "translationFr": "Pourriez-vous me dire où tourne le broker MQTT ? Je me demande aussi pourquoi la latence a augmenté après la mise à jour."
+    },
+    "exercises": [
+      { "id": "d35-1", "type": "choice", "promptFr": "Choisis l'ordre des mots juste.", "q": "Do you know ___?", "options": ["what time the lab closes", "what time does the lab close", "what time closes the lab"], "answer": "what time the lab closes", "rule": "Dans une question indirecte, on garde l'ordre affirmatif : sujet + verbe.", "tag": "indirect-question" },
+      { "id": "d35-2", "type": "fill", "promptFr": "Complète la question indirecte.", "q": "Could you tell me where the backup gateway ___ (be)?", "answer": "is", "rule": "Le verbe 'is' passe après le sujet 'the backup gateway'.", "tag": "indirect-question" },
+      { "id": "d35-3", "type": "order", "promptFr": "Remets les mots dans l'ordre.", "q": "Construis une demande polie.", "words": ["Could", "you", "tell", "me", "how", "this", "works"], "answer": "Could you tell me how this works", "rule": "'how this works' (sujet + verbe), sans 'does'.", "tag": "indirect-question" },
+      { "id": "d35-4", "type": "listen", "promptFr": "Écoute la demande et identifie la question cachée.", "q": "What does he want to know?", "audioText": "Can you tell me if the sensor is waterproof?", "options": ["Si le capteur est étanche", "Combien coûte le capteur", "Qui a soudé le capteur"], "answer": "Si le capteur est étanche", "rule": "'if' introduit une question indirecte fermée.", "tag": "indirect-question" },
+      { "id": "d35-5", "type": "translate", "promptFr": "Traduis en anglais :", "q": "Sais-tu où est l'antenne ?", "answer": "Do you know where the antenna is?", "acceptedAnswers": ["do you know where the antenna is"], "rule": "'where the antenna is', et non 'where is the antenna'.", "tag": "indirect-question" },
+      { "id": "d35-6", "type": "speak", "promptFr": "Prononce cette question polie :", "q": "Could you tell me why the packet was dropped?", "answer": "Could you tell me why the packet was dropped?", "rule": "Attention au bloc 'why the packet was dropped'.", "tag": "pronunciation" }
+    ],
+    "production": {
+      "promptFr": "Écris 2 questions indirectes polies commençant par 'Could you tell me...' ou 'Do you know...'.",
+      "promptEn": "Write 2 polite indirect questions.",
+      "mustUseWords": ["know"]
+    },
+    "vocabIds": ["w014", "w015", "w017"]
+  },
+  {
+    "day": 61,
+    "phaseLabel": "Niveau 3 · Fluidité & Technique",
+    "level": 3,
+    "theme": "Rapport technique & architecture IoT (relatives + passive)",
+    "objectives": ["Décrire un système électronique/télécoms complet avec précision"],
+    "model": {
+      "text": "Our architecture relies on low-power nodes which measure air quality every five minutes. Data is transmitted through a LoRa gateway and stored locally to ensure reliable alerts even during a network outage.",
+      "translationFr": "Notre architecture repose sur des nœuds basse consommation qui mesurent la qualité de l'air toutes les cinq minutes. Les données sont transmises via une passerelle LoRa et stockées localement pour garantir des alertes fiables même en cas de coupure réseau."
+    },
+    "exercises": [
+      { "id": "d61-1", "type": "choice", "promptFr": "Choisis le pronom relatif juste pour un équipement.", "q": "We replaced the switch ___ caused random packet drops.", "options": ["who", "which", "where"], "answer": "which", "rule": "Pour un objet ou appareil, utilise 'which' ou 'that'.", "tag": "relative-pronoun" },
+      { "id": "d61-2", "type": "fill", "promptFr": "Complète avec la bonne préposition technique.", "q": "Telemetry flows ___ the gateway within two seconds.", "answer": "through", "rule": "'through' exprime le passage à travers un canal ou équipement.", "tag": "prepositions" },
+      { "id": "d61-3", "type": "order", "promptFr": "Remets les mots dans l'ordre.", "q": "Formule une recommandation technique.", "words": ["I", "suggest", "calibrating", "every", "sensor", "before", "deployment"], "answer": "I suggest calibrating every sensor before deployment", "rule": "'suggest' + verbe en -ing.", "tag": "suggest-ing" },
+      { "id": "d61-4", "type": "listen", "promptFr": "Écoute le point projet.", "q": "Why did they switch to wired Ethernet?", "audioText": "Although Wi-Fi was easier to install, we switched to Ethernet because we needed steady latency.", "options": ["Pour obtenir une latence stable", "Parce que le câble était gratuit", "Pour réduire la taille de la carte"], "answer": "Pour obtenir une latence stable", "rule": "'steady latency' = latence stable.", "tag": "listening" },
+      { "id": "d61-5", "type": "translate", "promptFr": "Traduis en anglais :", "q": "Je suggère de comparer les deux fréquences avant la démo.", "answer": "I suggest comparing both frequencies before the demo.", "acceptedAnswers": ["i suggest comparing the two frequencies before the demo"], "rule": "suggest + -ing (comparing).", "tag": "suggest-ing" },
+      { "id": "d61-6", "type": "speak", "promptFr": "Présente cette phrase à l'oral :", "q": "This module delivers accurate data while keeping power consumption low.", "answer": "This module delivers accurate data while keeping power consumption low.", "rule": "Rythme posé sur 'accurate data' et 'power consumption'.", "tag": "pronunciation" }
+    ],
+    "production": {
+      "promptFr": "Rédige un mini compte-rendu (2-3 phrases) décrivant un module ou projet technique sur lequel tu travailles.",
+      "promptEn": "Write a short 2-3 sentence technical update on a project or prototype.",
+      "mustUseWords": ["which", "reliable"]
+    },
+    "vocabIds": ["w016", "w031", "w047"]
+  }
+]

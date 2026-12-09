@@ -1,0 +1,308 @@
+[
+  {
+    "id": "lt-a1-1",
+    "level": "A1",
+    "skill": "grammar",
+    "ruleTag": "present-be",
+    "ruleFr": "Avec 'he/she/it', on utilise 'is' au présent.",
+    "promptFr": "Choisis la forme correcte du verbe être.",
+    "question": "My brother ___ an engineering student.",
+    "options": ["am", "is", "are"],
+    "answer": "is"
+  },
+  {
+    "id": "lt-a1-2",
+    "level": "A1",
+    "skill": "vocab",
+    "ruleTag": "basic-vocab",
+    "ruleFr": "'Screen' signifie écran.",
+    "promptFr": "Quel mot désigne l'écran d'un appareil ?",
+    "question": "I check the sensor values on the ___.",
+    "options": ["screen", "chair", "window"],
+    "answer": "screen"
+  },
+  {
+    "id": "lt-a1-3",
+    "level": "A1",
+    "skill": "listening",
+    "ruleTag": "numbers-time",
+    "ruleFr": "'Half past seven' signifie 7 h 30.",
+    "promptFr": "Écoute la phrase et choisis l'heure mentionnée.",
+    "question": "What time does the lab open?",
+    "audioText": "The electronics lab opens at half past seven every morning.",
+    "options": ["07:00", "07:30", "08:30"],
+    "answer": "07:30"
+  },
+  {
+    "id": "lt-a1-4",
+    "level": "A1",
+    "skill": "reading",
+    "ruleTag": "preposition-place",
+    "ruleFr": "'On the desk' indique que l'objet est posé sur le bureau.",
+    "promptFr": "Lis la phrase et complète avec la bonne préposition.",
+    "question": "The multimeter is ___ the desk, next to the laptop.",
+    "options": ["on", "between", "into"],
+    "answer": "on"
+  },
+  {
+    "id": "lt-a1-5",
+    "level": "A1",
+    "skill": "grammar",
+    "ruleTag": "present-simple",
+    "ruleFr": "À la 3e personne du singulier, on ajoute -s au verbe.",
+    "promptFr": "Choisis le verbe qui convient.",
+    "question": "She ___ Python every afternoon for her project.",
+    "options": ["study", "studies", "studying"],
+    "answer": "studies"
+  },
+  {
+    "id": "lt-a1-6",
+    "level": "A1",
+    "skill": "vocab",
+    "ruleTag": "basic-adjectives",
+    "ruleFr": "'Cheap' est le contraire de 'expensive'.",
+    "promptFr": "Complète la phrase avec le bon adjectif.",
+    "question": "This microcontroller costs only 3 euros: it is very ___.",
+    "options": ["cheap", "heavy", "hungry"],
+    "answer": "cheap"
+  },
+  {
+    "id": "lt-a2-1",
+    "level": "A2",
+    "skill": "grammar",
+    "ruleTag": "past-irregular",
+    "ruleFr": "Le passé simple de 'go' est 'went'.",
+    "promptFr": "Complète cette phrase au passé.",
+    "question": "Yesterday I ___ to the campus lab to test my antenna.",
+    "options": ["go", "went", "gone"],
+    "answer": "went"
+  },
+  {
+    "id": "lt-a2-2",
+    "level": "A2",
+    "skill": "grammar",
+    "ruleTag": "past-irregular",
+    "ruleFr": "Le passé simple de 'make' est 'made'.",
+    "promptFr": "Choisis la forme passée de 'make'.",
+    "question": "Last week we ___ a solar-powered weather station.",
+    "options": ["maked", "made", "make"],
+    "answer": "made"
+  },
+  {
+    "id": "lt-a2-3",
+    "level": "A2",
+    "skill": "vocab",
+    "ruleTag": "tech-vocab",
+    "ruleFr": "'Measure' signifie mesurer une grandeur physique.",
+    "promptFr": "Choisis le verbe adapté au contexte.",
+    "question": "We use a thermometer to ___ the room temperature.",
+    "options": ["measure", "borrow", "forget"],
+    "answer": "measure"
+  },
+  {
+    "id": "lt-a2-4",
+    "level": "A2",
+    "skill": "listening",
+    "ruleTag": "past-questions",
+    "ruleFr": "'Did you check' forme une question au passé simple.",
+    "promptFr": "Écoute la question et choisis la réponse logique.",
+    "question": "What is the speaker asking about?",
+    "audioText": "Did you check the battery voltage before turning on the router?",
+    "options": ["La tension de la batterie", "Le mot de passe Wi-Fi", "L'heure du train"],
+    "answer": "La tension de la batterie"
+  },
+  {
+    "id": "lt-a2-5",
+    "level": "A2",
+    "skill": "reading",
+    "ruleTag": "comparatives",
+    "ruleFr": "Les adjectifs courts prennent -er + than pour comparer.",
+    "promptFr": "Lis la phrase et complète le comparatif.",
+    "question": "Fiber internet is much ___ than old copper cables.",
+    "options": ["fast", "faster", "fastest"],
+    "answer": "faster"
+  },
+  {
+    "id": "lt-a2-6",
+    "level": "A2",
+    "skill": "grammar",
+    "ruleTag": "frequency-adverbs",
+    "ruleFr": "L'adverbe de fréquence se place avant le verbe principal.",
+    "promptFr": "Choisis l'ordre correct des mots.",
+    "question": "Choose the natural sentence:",
+    "options": [
+      "I always check my logs in the morning.",
+      "I check always my logs in the morning.",
+      "Always I check in the morning my logs."
+    ],
+    "answer": "I always check my logs in the morning."
+  },
+  {
+    "id": "lt-a2-7",
+    "level": "A2",
+    "skill": "vocab",
+    "ruleTag": "preposition-time",
+    "ruleFr": "On utilise 'for' pour une durée (for two hours).",
+    "promptFr": "Complète avec la bonne préposition de durée.",
+    "question": "The node transmitted data continuously ___ four hours.",
+    "options": ["since", "for", "during"],
+    "answer": "for"
+  },
+  {
+    "id": "lt-b1-1",
+    "level": "B1",
+    "skill": "grammar",
+    "ruleTag": "conditional-1",
+    "ruleFr": "Au conditionnel 1 : 'If' + présent simple, 'will' + verbe.",
+    "promptFr": "Complète cette phrase conditionnelle.",
+    "question": "If the signal ___ weak, the gateway will switch to backup mode.",
+    "options": ["is", "will be", "was"],
+    "answer": "is"
+  },
+  {
+    "id": "lt-b1-2",
+    "level": "B1",
+    "skill": "grammar",
+    "ruleTag": "indirect-question",
+    "ruleFr": "Dans une question indirecte, on garde l'ordre sujet + verbe.",
+    "promptFr": "Choisis la question polie correcte.",
+    "question": "Could you tell me ___?",
+    "options": [
+      "where the nearest access point is",
+      "where is the nearest access point",
+      "where does the nearest access point"
+    ],
+    "answer": "where the nearest access point is"
+  },
+  {
+    "id": "lt-b1-3",
+    "level": "B1",
+    "skill": "grammar",
+    "ruleTag": "relative-pronoun",
+    "ruleFr": "'Which' (ou 'that') s'utilise pour désigner un objet ou appareil.",
+    "promptFr": "Complète la proposition relative.",
+    "question": "This is the LoRa module ___ sends telemetry every ten minutes.",
+    "options": ["who", "which", "whom"],
+    "answer": "which"
+  },
+  {
+    "id": "lt-b1-4",
+    "level": "B1",
+    "skill": "grammar",
+    "ruleTag": "suggest-ing",
+    "ruleFr": "Après 'suggest', le verbe prend la forme en -ing.",
+    "promptFr": "Choisis la structure correcte après 'suggest'.",
+    "question": "I suggest ___ the firmware before running the field test.",
+    "options": ["to update", "updating", "update"],
+    "answer": "updating"
+  },
+  {
+    "id": "lt-b1-5",
+    "level": "B1",
+    "skill": "listening",
+    "ruleTag": "conditional-2",
+    "ruleFr": "'If I had..., I would...' exprime une situation hypothétique.",
+    "promptFr": "Écoute la phrase et choisis ce qu'elle signifie.",
+    "question": "What does the engineer mean?",
+    "audioText": "If I had an oscilloscope at home, I would debug this circuit tonight.",
+    "options": [
+      "Il n'a pas d'oscilloscope chez lui ce soir.",
+      "Il a déjà réparé le circuit ce matin.",
+      "Il va acheter un oscilloscope demain."
+    ],
+    "answer": "Il n'a pas d'oscilloscope chez lui ce soir."
+  },
+  {
+    "id": "lt-b1-6",
+    "level": "B1",
+    "skill": "reading",
+    "ruleTag": "present-perfect",
+    "ruleFr": "'Since 2024' appelle le present perfect ('have worked').",
+    "promptFr": "Complète la phrase avec le temps juste.",
+    "question": "Our team ___ on this smart-grid prototype since January.",
+    "options": ["worked", "has worked", "is working"],
+    "answer": "has worked"
+  },
+  {
+    "id": "lt-b1-7",
+    "level": "B1",
+    "skill": "vocab",
+    "ruleTag": "b1-linking",
+    "ruleFr": "'Although' signifie 'bien que' et introduit une concession.",
+    "promptFr": "Choisis le connecteur logique adapté.",
+    "question": "___ the latency was low, several packets were dropped.",
+    "options": ["Although", "Because", "Therefore"],
+    "answer": "Although"
+  },
+  {
+    "id": "lt-b2-1",
+    "level": "B2",
+    "skill": "grammar",
+    "ruleTag": "i-wish",
+    "ruleFr": "Après 'I wish' pour un regret présent, on emploie le prétérit (knew / had).",
+    "promptFr": "Exprime un souhait au présent.",
+    "question": "I wish I ___ how to optimize this RF filter without extra components.",
+    "options": ["know", "knew", "will know"],
+    "answer": "knew"
+  },
+  {
+    "id": "lt-b2-2",
+    "level": "B2",
+    "skill": "grammar",
+    "ruleTag": "past-perfect",
+    "ruleFr": "Le past perfect ('had + participe') indique une action antérieure au passé.",
+    "promptFr": "Complète avec le temps qui montre l'antériorité.",
+    "question": "By the time the technician arrived, the backup generator ___ automatically.",
+    "options": ["started", "had started", "has started"],
+    "answer": "had started"
+  },
+  {
+    "id": "lt-b2-3",
+    "level": "B2",
+    "skill": "vocab",
+    "ruleTag": "b2-collocations",
+    "ruleFr": "'Address an issue' signifie traiter / résoudre un problème.",
+    "promptFr": "Choisis la collocation professionnelle juste.",
+    "question": "We need to ___ the packet-loss issue before the client demo.",
+    "options": ["address", "speak", "arrive"],
+    "answer": "address"
+  },
+  {
+    "id": "lt-b2-4",
+    "level": "B2",
+    "skill": "listening",
+    "ruleTag": "passive-modal",
+    "ruleFr": "'Must be calibrated' est un passif avec modal (doit être calibré).",
+    "promptFr": "Écoute l'extrait et identifie l'action requise.",
+    "question": "What must happen before deployment?",
+    "audioText": "Every sensor node must be calibrated indoors before it is deployed on the roof.",
+    "options": [
+      "Calibrer les nœuds à l'intérieur avant la pose",
+      "Installer les capteurs sous la pluie",
+      "Remplacer tous les câbles du toit"
+    ],
+    "answer": "Calibrer les nœuds à l'intérieur avant la pose"
+  },
+  {
+    "id": "lt-b2-5",
+    "level": "B2",
+    "skill": "reading",
+    "ruleTag": "conditional-3",
+    "ruleFr": "Conditionnel 3 ('had checked ... would have avoided') pour un regret passé.",
+    "promptFr": "Choisis la structure du regret dans le passé.",
+    "question": "If we had checked the polarity earlier, we ___ burning the regulator.",
+    "options": ["avoided", "would avoid", "would have avoided"],
+    "answer": "would have avoided"
+  },
+  {
+    "id": "lt-b2-6",
+    "level": "B2",
+    "skill": "grammar",
+    "ruleTag": "reported-speech",
+    "ruleFr": "Au discours rapporté au passé, 'will' devient 'would'.",
+    "promptFr": "Transforme au discours rapporté.",
+    "question": "The lead engineer said the new firmware ___ ready on Friday.",
+    "options": ["will be", "would be", "is"],
+    "answer": "would be"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ft-01",
+    "wrong": "I am agree with your solution.",
+    "right": "I agree with your solution.",
+    "ruleTag": "french-trap-agree",
+    "ruleFr": "En anglais, 'agree' est un verbe (jamais 'am agree').",
+    "q": "Which sentence is correct?",
+    "options": ["I agree with your proposal.", "I am agree with your proposal.", "I am agreed with your proposal."],
+    "answer": "I agree with your proposal."
+  },
+  {
+    "id": "ft-02",
+    "wrong": "Can you explain me this circuit?",
+    "right": "Can you explain this circuit to me?",
+    "ruleTag": "french-trap-explain",
+    "ruleFr": "On dit toujours 'explain [something] to [someone]', jamais 'explain me'.",
+    "q": "Please ___ how the MQTT broker handles retries.",
+    "options": ["explain to me", "explain me", "explain at me"],
+    "answer": "explain to me"
+  },
+  {
+    "id": "ft-03",
+    "wrong": "It depends of the antenna gain.",
+    "right": "It depends on the antenna gain.",
+    "ruleTag": "french-trap-depend",
+    "ruleFr": "'Depend' se construit toujours avec 'on' (jamais 'of').",
+    "q": "Battery life depends ___ the transmission interval.",
+    "options": ["on", "of", "from"],
+    "answer": "on"
+  },
+  {
+    "id": "ft-04",
+    "wrong": "I study English since two years.",
+    "right": "I have been studying English for two years.",
+    "ruleTag": "french-trap-for-since",
+    "ruleFr": "'for' + durée (two years) ; 'since' + point de départ précis (2024, Monday).",
+    "q": "We have used this LoRa gateway ___ six months.",
+    "options": ["for", "since", "during"],
+    "answer": "for"
+  },
+  {
+    "id": "ft-05",
+    "wrong": "I suggest to test the voltage first.",
+    "right": "I suggest testing the voltage first.",
+    "ruleTag": "suggest-ing",
+    "ruleFr": "Après 'suggest', utilisez directement -ing (jamais 'suggest to + verbe').",
+    "q": "I suggest ___ the logs before replacing the board.",
+    "options": ["checking", "to check", "check"],
+    "answer": "checking"
+  },
+  {
+    "id": "ft-06",
+    "wrong": "We must to verify the polarity.",
+    "right": "We must verify the polarity.",
+    "ruleTag": "modals",
+    "ruleFr": "Après can/must/should, jamais de 'to'.",
+    "q": "You ___ disconnect the battery before soldering.",
+    "options": ["must", "must to", "have must"],
+    "answer": "must"
+  },
+  {
+    "id": "ft-07",
+    "wrong": "I need more informations about the chip.",
+    "right": "I need more information about the chip.",
+    "ruleTag": "french-trap-uncountable",
+    "ruleFr": "'information', 'advice' et 'equipment' sont indénombrables en anglais (pas de -s).",
+    "q": "The datasheet gives useful ___ about power pins.",
+    "options": ["information", "informations", "an information"],
+    "answer": "information"
+  },
+  {
+    "id": "ft-08",
+    "wrong": "I have 21 years old.",
+    "right": "I am 21 years old.",
+    "ruleTag": "french-trap-age",
+    "ruleFr": "Pour l'âge, l'anglais utilise 'be' (I am 21), jamais 'have'.",
+    "q": "My younger brother ___ nineteen years old.",
+    "options": ["is", "has", "have"],
+    "answer": "is"
+  },
+  {
+    "id": "ft-09",
+    "wrong": "Listen the audio carefully.",
+    "right": "Listen to the audio carefully.",
+    "ruleTag": "french-trap-listen",
+    "ruleFr": "'Listen' demande toujours la préposition 'to' devant un objet.",
+    "q": "Every morning I listen ___ an English tech podcast.",
+    "options": ["to", "at", "—"],
+    "answer": "to"
+  },
+  {
+    "id": "ft-10",
+    "wrong": "We discussed about the antenna range.",
+    "right": "We discussed the antenna range.",
+    "ruleTag": "french-trap-discuss",
+    "ruleFr": "'Discuss' est transitif direct : pas de 'about' juste après.",
+    "q": "Yesterday the team ___ the deployment schedule.",
+    "options": ["discussed", "discussed about", "discussed on"],
+    "answer": "discussed"
+  },
+  {
+    "id": "ft-11",
+    "wrong": "Despite of the interference, the link worked.",
+    "right": "Despite the interference, the link worked.",
+    "ruleTag": "french-trap-despite",
+    "ruleFr": "'Despite' s'emploie sans 'of' (ou bien 'In spite of').",
+    "q": "___ the heavy rain, the outdoor sensor stayed online.",
+    "options": ["Despite", "Despite of", "Although of"],
+    "answer": "Despite"
+  },
+  {
+    "id": "ft-12",
+    "wrong": "I am waiting you at the lab.",
+    "right": "I am waiting for you at the lab.",
+    "ruleTag": "french-trap-wait",
+    "ruleFr": "On dit toujours 'wait for [someone/something]'.",
+    "q": "We are waiting ___ the PCB delivery.",
+    "options": ["for", "at", "—"],
+    "answer": "for"
+  },
+  {
+    "id": "ft-13",
+    "wrong": "Look this oscilloscope screen.",
+    "right": "Look at this oscilloscope screen.",
+    "ruleTag": "french-trap-look",
+    "ruleFr": "'Look at' pour diriger le regard vers quelque chose.",
+    "q": "Look ___ the waveform on channel two.",
+    "options": ["at", "to", "on"],
+    "answer": "at"
+  },
+  {
+    "id": "ft-14",
+    "wrong": "I did a mistake in the wiring.",
+    "right": "I made a mistake in the wiring.",
+    "ruleTag": "french-trap-make-do",
+    "ruleFr": "On dit 'make a mistake', 'make a decision', 'make progress' (pas 'do').",
+    "q": "Don't worry if you ___ a mistake while speaking.",
+    "options": ["make", "do", "take"],
+    "answer": "make"
+  },
+  {
+    "id": "ft-15",
+    "wrong": "She asked to me where the lab is.",
+    "right": "She asked me where the lab is.",
+    "ruleTag": "french-trap-ask",
+    "ruleFr": "'ask [someone]', jamais 'ask to [someone]'.",
+    "q": "My supervisor asked ___ to send the log file.",
+    "options": ["me", "to me", "at me"],
+    "answer": "me"
+  },
+  {
+    "id": "ft-16",
+    "wrong": "He entered in the workshop.",
+    "right": "He entered the workshop.",
+    "ruleTag": "french-trap-enter",
+    "ruleFr": "'Enter' un lieu physique s'utilise sans 'in' ou 'into'.",
+    "q": "Please wipe your shoes before entering ___.",
+    "options": ["the clean room", "in the clean room", "into the clean room"],
+    "answer": "the clean room"
+  }
+]

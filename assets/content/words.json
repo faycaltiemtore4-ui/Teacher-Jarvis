@@ -1,0 +1,4650 @@
+[
+  {
+    "id": "w001",
+    "word": "resistor",
+    "translationFr": "résistance (composant)",
+    "phonetic": "/rɪˈzɪstər/",
+    "category": "electronics",
+    "level": "A2",
+    "examples": [
+      "Add a 10k resistor before the LED.",
+      "This resistor limits the current safely.",
+      "Measure the resistor value with a multimeter."
+    ],
+    "chunk": "add a 10k resistor"
+  },
+  {
+    "id": "w002",
+    "word": "voltage",
+    "translationFr": "tension électrique",
+    "phonetic": "/ˈvoʊltɪdʒ/",
+    "category": "electronics",
+    "level": "A2",
+    "examples": [
+      "The battery voltage dropped to 3.2 volts.",
+      "Check the input voltage before powering the board.",
+      "High voltage circuits require strict safety rules."
+    ],
+    "chunk": "check the input voltage"
+  },
+  {
+    "id": "w003",
+    "word": "circuit",
+    "translationFr": "circuit électrique",
+    "phonetic": "/ˈsɜːrkɪt/",
+    "category": "electronics",
+    "level": "A2",
+    "examples": [
+      "Yesterday I built a simple LED circuit.",
+      "There is a short circuit on the prototype.",
+      "Test the circuit on a breadboard first."
+    ],
+    "chunk": "test the circuit"
+  },
+  {
+    "id": "w004",
+    "word": "sensor",
+    "translationFr": "capteur",
+    "phonetic": "/ˈsensər/",
+    "category": "electronics",
+    "level": "A2",
+    "examples": [
+      "The temperature sensor sends data every minute.",
+      "We mounted the humidity sensor near the window.",
+      "Calibrate the sensor before the field test."
+    ],
+    "chunk": "calibrate the sensor"
+  },
+  {
+    "id": "w005",
+    "word": "battery",
+    "translationFr": "batterie / pile",
+    "phonetic": "/ˈbætəri/",
+    "category": "electronics",
+    "level": "A1",
+    "examples": [
+      "The battery lasts for three days in sleep mode.",
+      "Replace the old battery before the demo.",
+      "Solar panels recharge the backup battery."
+    ],
+    "chunk": "recharge the backup battery"
+  },
+  {
+    "id": "w006",
+    "word": "wire",
+    "translationFr": "fil électrique / câble",
+    "phonetic": "/ˈwaɪər/",
+    "category": "electronics",
+    "level": "A1",
+    "examples": [
+      "Connect the red wire to the positive pin.",
+      "Keep every wire short to reduce noise.",
+      "A loose wire caused the connection drop."
+    ],
+    "chunk": "connect the red wire"
+  },
+  {
+    "id": "w007",
+    "word": "switch",
+    "translationFr": "interrupteur / commutateur",
+    "phonetic": "/swɪtʃ/",
+    "category": "electronics",
+    "level": "A2",
+    "examples": [
+      "Press the power switch to start the device.",
+      "The network switch links all lab computers.",
+      "We replaced the broken switch yesterday."
+    ],
+    "chunk": "press the power switch"
+  },
+  {
+    "id": "w008",
+    "word": "board",
+    "translationFr": "carte électronique",
+    "phonetic": "/bɔːrd/",
+    "category": "electronics",
+    "level": "A2",
+    "examples": [
+      "The ESP32 board has built-in Wi-Fi.",
+      "Clean the printed circuit board after soldering.",
+      "My new board arrived from the factory today."
+    ],
+    "chunk": "printed circuit board"
+  },
+  {
+    "id": "w009",
+    "word": "power",
+    "translationFr": "alimentation / puissance",
+    "phonetic": "/ˈpaʊər/",
+    "category": "electronics",
+    "level": "A2",
+    "examples": [
+      "Low power consumption is essential for IoT.",
+      "Turn off the power supply before changing parts.",
+      "This small module uses very little power."
+    ],
+    "chunk": "turn off the power supply"
+  },
+  {
+    "id": "w010",
+    "word": "measure",
+    "translationFr": "mesurer",
+    "phonetic": "/ˈmeʒər/",
+    "category": "electronics",
+    "level": "A2",
+    "examples": [
+      "We measure current in amperes.",
+      "Let us measure the signal strength outside.",
+      "The probe measures temperature accurately."
+    ],
+    "chunk": "measure the signal strength"
+  },
+  {
+    "id": "w011",
+    "word": "signal",
+    "translationFr": "signal",
+    "phonetic": "/ˈsɪɡnəl/",
+    "category": "telecoms",
+    "level": "A2",
+    "examples": [
+      "The radio signal is weak inside the basement.",
+      "Thick concrete walls block the Wi-Fi signal.",
+      "Amplify the signal before sending it."
+    ],
+    "chunk": "the radio signal is weak"
+  },
+  {
+    "id": "w012",
+    "word": "antenna",
+    "translationFr": "antenne",
+    "phonetic": "/ænˈtenə/",
+    "category": "telecoms",
+    "level": "A2",
+    "examples": [
+      "Rotate the antenna to improve reception.",
+      "An external antenna doubles the wireless range.",
+      "We tested a compact 2.4 GHz antenna."
+    ],
+    "chunk": "rotate the antenna"
+  },
+  {
+    "id": "w013",
+    "word": "network",
+    "translationFr": "réseau",
+    "phonetic": "/ˈnetwɜːrk/",
+    "category": "telecoms",
+    "level": "A2",
+    "examples": [
+      "The campus network supports thousands of users.",
+      "Configure a private network for the sensors.",
+      "Packet loss slowed down the whole network."
+    ],
+    "chunk": "configure a private network"
+  },
+  {
+    "id": "w014",
+    "word": "gateway",
+    "translationFr": "passerelle réseau",
+    "phonetic": "/ˈɡeɪtweɪ/",
+    "category": "telecoms",
+    "level": "B1",
+    "examples": [
+      "The LoRa gateway forwards messages to the cloud.",
+      "Place the gateway on the highest floor.",
+      "All ten sensors talk to one gateway."
+    ],
+    "chunk": "place the gateway high"
+  },
+  {
+    "id": "w015",
+    "word": "latency",
+    "translationFr": "latence / délai",
+    "phonetic": "/ˈleɪtənsi/",
+    "category": "telecoms",
+    "level": "B1",
+    "examples": [
+      "Low latency matters for real-time control.",
+      "Fiber connections reduce latency dramatically.",
+      "We measured 18 ms latency on the link."
+    ],
+    "chunk": "low latency matters"
+  },
+  {
+    "id": "w016",
+    "word": "bandwidth",
+    "translationFr": "bande passante",
+    "phonetic": "/ˈbændwɪdθ/",
+    "category": "telecoms",
+    "level": "B1",
+    "examples": [
+      "Video streaming consumes high bandwidth.",
+      "This narrow channel uses minimal bandwidth.",
+      "Upgrade the link if bandwidth becomes tight."
+    ],
+    "chunk": "high bandwidth link"
+  },
+  {
+    "id": "w017",
+    "word": "packet",
+    "translationFr": "paquet de données",
+    "phonetic": "/ˈpækɪt/",
+    "category": "telecoms",
+    "level": "B1",
+    "examples": [
+      "Each packet includes a timestamp and checksum.",
+      "Lost packets trigger an automatic retry.",
+      "Inspect the incoming packets in Wireshark."
+    ],
+    "chunk": "lost data packets"
+  },
+  {
+    "id": "w018",
+    "word": "range",
+    "translationFr": "portée / plage",
+    "phonetic": "/reɪndʒ/",
+    "category": "telecoms",
+    "level": "A2",
+    "examples": [
+      "Bluetooth has a shorter range than LoRa.",
+      "Stay within range of the base station.",
+      "The sensor works in a wide temperature range."
+    ],
+    "chunk": "within wireless range"
+  },
+  {
+    "id": "w019",
+    "word": "upload",
+    "translationFr": "téléverser / envoyer",
+    "phonetic": "/ˈʌploʊd/",
+    "category": "telecoms",
+    "level": "A2",
+    "examples": [
+      "Upload the firmware to the microcontroller.",
+      "The device uploads logs every hour.",
+      "Did you upload the report before noon?"
+    ],
+    "chunk": "upload the firmware"
+  },
+  {
+    "id": "w020",
+    "word": "frequency",
+    "translationFr": "fréquence",
+    "phonetic": "/ˈfriːkwənsi/",
+    "category": "telecoms",
+    "level": "B1",
+    "examples": [
+      "European LoRa operates at the 868 MHz frequency.",
+      "Measure the clock frequency on pin 4.",
+      "Interference appeared on the same frequency."
+    ],
+    "chunk": "at the 868 MHz frequency"
+  },
+  {
+    "id": "w021",
+    "word": "build",
+    "translationFr": "construire / fabriquer",
+    "phonetic": "/bɪld/",
+    "category": "verbs",
+    "level": "A1",
+    "examples": [
+      "We build smart devices in our workshop.",
+      "Last month I built a solar charger.",
+      "Let us build a clean prototype today."
+    ],
+    "chunk": "build a clean prototype"
+  },
+  {
+    "id": "w022",
+    "word": "improve",
+    "translationFr": "améliorer",
+    "phonetic": "/ɪmˈpruːv/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Regular exercise can improve your sleep.",
+      "We improved battery life by thirty percent.",
+      "How can we improve this code?"
+    ],
+    "chunk": "improve your speaking"
+  },
+  {
+    "id": "w023",
+    "word": "explain",
+    "translationFr": "expliquer",
+    "phonetic": "/ɪkˈspleɪn/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Please explain how the protocol works.",
+      "She explained the bug in two minutes.",
+      "Can you explain this diagram to the team?"
+    ],
+    "chunk": "explain how it works"
+  },
+  {
+    "id": "w024",
+    "word": "avoid",
+    "translationFr": "éviter",
+    "phonetic": "/əˈvɔɪd/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Avoid touching live pins while testing.",
+      "Good comments help you avoid silly bugs.",
+      "I avoided the mistake by checking twice."
+    ],
+    "chunk": "avoid silly mistakes"
+  },
+  {
+    "id": "w025",
+    "word": "suggest",
+    "translationFr": "suggérer / proposer",
+    "phonetic": "/səˈdʒest/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "I suggest restarting the server now.",
+      "She suggested adding a fuse for safety.",
+      "What do you suggest for the next step?"
+    ],
+    "chunk": "suggest restarting now"
+  },
+  {
+    "id": "w026",
+    "word": "solve",
+    "translationFr": "résoudre",
+    "phonetic": "/sɑːlv/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Together we solved the routing problem.",
+      "This patch solves the memory leak.",
+      "How did you solve that tricky issue?"
+    ],
+    "chunk": "solve the routing problem"
+  },
+  {
+    "id": "w027",
+    "word": "deliver",
+    "translationFr": "livrer / fournir",
+    "phonetic": "/dɪˈlɪvər/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "We will deliver the final demo on Friday.",
+      "The courier delivered the components early.",
+      "This regulator delivers a stable 5 volts."
+    ],
+    "chunk": "deliver the final demo"
+  },
+  {
+    "id": "w028",
+    "word": "compare",
+    "translationFr": "comparer",
+    "phonetic": "/kəmˈper/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Compare the two curves on the screen.",
+      "We compared Wi-Fi and Zigbee yesterday.",
+      "Always compare prices before ordering parts."
+    ],
+    "chunk": "compare the two curves"
+  },
+  {
+    "id": "w029",
+    "word": "discover",
+    "translationFr": "découvrir",
+    "phonetic": "/dɪˈskʌvər/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "I discovered a hidden pinout error.",
+      "They discovered a faster routing algorithm.",
+      "Read the datasheet to discover new features."
+    ],
+    "chunk": "discover new features"
+  },
+  {
+    "id": "w030",
+    "word": "maintain",
+    "translationFr": "maintenir / entretenir",
+    "phonetic": "/meɪnˈteɪn/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "It is easy to maintain clean modular code.",
+      "We maintain three servers at the university.",
+      "Maintain a steady rhythm every morning."
+    ],
+    "chunk": "maintain a steady rhythm"
+  },
+  {
+    "id": "w031",
+    "word": "accurate",
+    "translationFr": "précis / exact",
+    "phonetic": "/ˈækjərət/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "The GPS reading is accurate within two meters.",
+      "Give an accurate estimate of the budget.",
+      "Calibrated sensors provide accurate data."
+    ],
+    "chunk": "accurate reading"
+  },
+  {
+    "id": "w032",
+    "word": "bright",
+    "translationFr": "lumineux / vif",
+    "phonetic": "/braɪt/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "The green LED is very bright.",
+      "It was a bright sunny morning in town.",
+      "Lower the screen brightness at night."
+    ],
+    "chunk": "bright sunny morning"
+  },
+  {
+    "id": "w033",
+    "word": "calm",
+    "translationFr": "calme / serein",
+    "phonetic": "/kɑːm/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Stay calm when a demo fails.",
+      "The sea was calm before the storm.",
+      "The sea was calm before the storm."
+    ],
+    "chunk": "stay calm under pressure"
+  },
+  {
+    "id": "w034",
+    "word": "durable",
+    "translationFr": "durable / résistant",
+    "phonetic": "/ˈdʊrəbəl/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Choose a durable plastic case for outdoor use.",
+      "Industrial connectors are more durable.",
+      "Good habits create durable progress."
+    ],
+    "chunk": "durable good habits"
+  },
+  {
+    "id": "w035",
+    "word": "efficient",
+    "translationFr": "efficace / économe",
+    "phonetic": "/ɪˈfɪʃənt/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Deep sleep makes the sensor very efficient.",
+      "Writing short functions is more efficient.",
+      "Solar heating is clean and efficient."
+    ],
+    "chunk": "clean and efficient"
+  },
+  {
+    "id": "w036",
+    "word": "flexible",
+    "translationFr": "flexible / adaptable",
+    "phonetic": "/ˈfleksəbəl/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Use a flexible cable inside the hinge.",
+      "The modular schedule is flexible.",
+      "Python is a flexible language for tests."
+    ],
+    "chunk": "flexible schedule"
+  },
+  {
+    "id": "w037",
+    "word": "gradual",
+    "translationFr": "progressif",
+    "phonetic": "/ˈɡrædʒuəl/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Learning a language is a gradual process.",
+      "Notice the gradual drop in temperature.",
+      "The alarm uses a gradual volume ramp."
+    ],
+    "chunk": "a gradual process"
+  },
+  {
+    "id": "w038",
+    "word": "heavy",
+    "translationFr": "lourd",
+    "phonetic": "/ˈhevi/",
+    "category": "adjectives",
+    "level": "A1",
+    "examples": [
+      "Lead batteries are too heavy for drones.",
+      "There was heavy traffic near the station.",
+      "This metal enclosure feels quite heavy."
+    ],
+    "chunk": "heavy traffic"
+  },
+  {
+    "id": "w039",
+    "word": "independent",
+    "translationFr": "indépendant",
+    "phonetic": "/ˌɪndɪˈpendənt/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Each sensor node is independent.",
+      "You will feel more independent in English.",
+      "Run an independent check on the power rail."
+    ],
+    "chunk": "feel more independent"
+  },
+  {
+    "id": "w040",
+    "word": "keen",
+    "translationFr": "enthousiaste / vif",
+    "phonetic": "/kiːn/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Samira is keen on embedded systems.",
+      "She has a keen eye for small details.",
+      "They were keen to start the robotics club."
+    ],
+    "chunk": "keen on embedded systems"
+  },
+  {
+    "id": "w041",
+    "word": "loose",
+    "translationFr": "desserré / lâche",
+    "phonetic": "/luːs/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Check if any screw is loose inside the box.",
+      "A loose connector caused random resets.",
+      "Tie the loose cables together cleanly."
+    ],
+    "chunk": "a loose connector"
+  },
+  {
+    "id": "w042",
+    "word": "modern",
+    "translationFr": "moderne",
+    "phonetic": "/ˈmɑːdərn/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Modern phones support fast wireless charging.",
+      "Our city built a modern tramway line.",
+      "This chip uses modern encryption."
+    ],
+    "chunk": "modern equipment"
+  },
+  {
+    "id": "w043",
+    "word": "narrow",
+    "translationFr": "étroit",
+    "phonetic": "/ˈnæroʊ/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "The hallway in the old building is narrow.",
+      "Use a narrow pulse to save energy.",
+      "We drove down a narrow country road."
+    ],
+    "chunk": "a narrow country road"
+  },
+  {
+    "id": "w044",
+    "word": "obvious",
+    "translationFr": "évident",
+    "phonetic": "/ˈɑːbviəs/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "The burnt capacitor was an obvious clue.",
+      "It is obvious that practice pays off.",
+      "Check the obvious things before panicking."
+    ],
+    "chunk": "an obvious clue"
+  },
+  {
+    "id": "w045",
+    "word": "patient",
+    "translationFr": "patient",
+    "phonetic": "/ˈpeɪʃənt/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Be patient when debugging hardware.",
+      "A good tutor is always patient.",
+      "Wait with patient focus for the upload."
+    ],
+    "chunk": "be patient when debugging"
+  },
+  {
+    "id": "w046",
+    "word": "quiet",
+    "translationFr": "silencieux / calme",
+    "phonetic": "/ˈkwaɪət/",
+    "category": "adjectives",
+    "level": "A1",
+    "examples": [
+      "The library is quiet early in the morning.",
+      "This cooling fan is remarkably quiet.",
+      "We found a quiet corner in the library."
+    ],
+    "chunk": "find a quiet corner"
+  },
+  {
+    "id": "w047",
+    "word": "reliable",
+    "translationFr": "fiable",
+    "phonetic": "/rɪˈlaɪəbəl/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Wired Ethernet is more reliable than Wi-Fi.",
+      "We need a reliable clock source.",
+      "He is a reliable teammate on every project."
+    ],
+    "chunk": "more reliable than Wi-Fi"
+  },
+  {
+    "id": "w048",
+    "word": "steady",
+    "translationFr": "régulier / stable",
+    "phonetic": "/ˈstedi/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "The boat kept a steady pace along the coast.",
+      "The voltage stayed steady during the load test.",
+      "Hold the soldering iron with a steady hand."
+    ],
+    "chunk": "keep a steady pace"
+  },
+  {
+    "id": "w049",
+    "word": "tiny",
+    "translationFr": "minuscule",
+    "phonetic": "/ˈtaɪni/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Surface-mount resistors are tiny.",
+      "A tiny typo broke the whole script.",
+      "Look at that tiny frog on the leaf."
+    ],
+    "chunk": "a tiny typo"
+  },
+  {
+    "id": "w050",
+    "word": "urgent",
+    "translationFr": "urgent",
+    "phonetic": "/ˈɜːrdʒənt/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Only pause for an urgent call.",
+      "They fixed the urgent server outage fast.",
+      "Send an email if the request is urgent."
+    ],
+    "chunk": "an urgent request"
+  },
+  {
+    "id": "w051",
+    "word": "valuable",
+    "translationFr": "précieux / utile",
+    "phonetic": "/ˈvæljuəbəl/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Feedback from users is very valuable.",
+      "You gained valuable experience in the lab.",
+      "Protect your valuable project backups."
+    ],
+    "chunk": "valuable experience"
+  },
+  {
+    "id": "w052",
+    "word": "wise",
+    "translationFr": "sage / judicieux",
+    "phonetic": "/waɪz/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "It is wise to back up your data weekly.",
+      "She gave me some wise career advice.",
+      "Taking a rest day is a wise choice."
+    ],
+    "chunk": "a wise choice"
+  },
+  {
+    "id": "w053",
+    "word": "young",
+    "translationFr": "jeune",
+    "phonetic": "/jʌŋ/",
+    "category": "adjectives",
+    "level": "A1",
+    "examples": [
+      "Many young engineers work on green tech.",
+      "A young couple opened a café near the station.",
+      "The young tree grew quickly in spring."
+    ],
+    "chunk": "many young engineers"
+  },
+  {
+    "id": "w054",
+    "word": "bridge",
+    "translationFr": "pont",
+    "phonetic": "/brɪdʒ/",
+    "category": "city",
+    "level": "A1",
+    "examples": [
+      "Cross the bridge to reach the train station.",
+      "A network bridge joins two segments.",
+      "They walked along the river near the old bridge."
+    ],
+    "chunk": "cross the bridge"
+  },
+  {
+    "id": "w055",
+    "word": "station",
+    "translationFr": "gare / station",
+    "phonetic": "/ˈsteɪʃən/",
+    "category": "city",
+    "level": "A1",
+    "examples": [
+      "My train leaves the main station at eight.",
+      "The weather station sits on the roof.",
+      "Meet me outside the subway station."
+    ],
+    "chunk": "at the main station"
+  },
+  {
+    "id": "w056",
+    "word": "library",
+    "translationFr": "bibliothèque",
+    "phonetic": "/ˈlaɪbreri/",
+    "category": "city",
+    "level": "A1",
+    "examples": [
+      "I study English in the campus library.",
+      "Borrow technical books from the library.",
+      "The city library stays open until nine."
+    ],
+    "chunk": "in the campus library"
+  },
+  {
+    "id": "w057",
+    "word": "market",
+    "translationFr": "marché",
+    "phonetic": "/ˈmɑːrkɪt/",
+    "category": "city",
+    "level": "A1",
+    "examples": [
+      "I went to the market for fresh fruit.",
+      "The electronics market sells spare parts.",
+      "On Saturday the street market is lively."
+    ],
+    "chunk": "at the street market"
+  },
+  {
+    "id": "w058",
+    "word": "traffic",
+    "translationFr": "circulation / trafic",
+    "phonetic": "/ˈtræfɪk/",
+    "category": "city",
+    "level": "A2",
+    "examples": [
+      "Heavy traffic delayed the bus this morning.",
+      "Monitor network traffic with a local tool.",
+      "Walk to campus to avoid city traffic."
+    ],
+    "chunk": "avoid city traffic"
+  },
+  {
+    "id": "w059",
+    "word": "workshop",
+    "translationFr": "atelier",
+    "phonetic": "/ˈwɜːrkʃɑːp/",
+    "category": "city",
+    "level": "A2",
+    "examples": [
+      "We solder prototypes in the hardware workshop.",
+      "There is a robotics workshop on Tuesday.",
+      "Keep all tools tidy in the workshop."
+    ],
+    "chunk": "in the hardware workshop"
+  },
+  {
+    "id": "w060",
+    "word": "river",
+    "translationFr": "rivière / fleuve",
+    "phonetic": "/ˈrɪvər/",
+    "category": "nature",
+    "level": "A1",
+    "examples": [
+      "Sensors monitor the water level of the river.",
+      "We ran five kilometers along the river.",
+      "Clean river water supports local wildlife."
+    ],
+    "chunk": "along the river"
+  },
+  {
+    "id": "w061",
+    "word": "forest",
+    "translationFr": "forêt",
+    "phonetic": "/ˈfɔːrɪst/",
+    "level": "A1",
+    "category": "nature",
+    "examples": [
+      "LoRa sensors detect fires inside the forest.",
+      "Trees in the forest block high frequencies.",
+      "We hiked through a peaceful pine forest."
+    ],
+    "chunk": "through the forest"
+  },
+  {
+    "id": "w062",
+    "word": "weather",
+    "translationFr": "météo / temps",
+    "phonetic": "/ˈweðər/",
+    "category": "nature",
+    "level": "A1",
+    "examples": [
+      "The weather is mild and sunny today.",
+      "Bad weather can affect satellite links.",
+      "Check the weather forecast before cycling."
+    ],
+    "chunk": "check the weather forecast"
+  },
+  {
+    "id": "w063",
+    "word": "cloud",
+    "translationFr": "nuage",
+    "phonetic": "/klaʊd/",
+    "category": "nature",
+    "level": "A1",
+    "examples": [
+      "Dark clouds appeared before the rain.",
+      "Data is stored both locally and in the cloud.",
+      "Sunlight broke through a thin white cloud."
+    ],
+    "chunk": "stored in the cloud"
+  },
+  {
+    "id": "w064",
+    "word": "storm",
+    "translationFr": "orage / tempête",
+    "phonetic": "/stɔːrm/",
+    "category": "nature",
+    "level": "A2",
+    "examples": [
+      "Unplug sensitive gear during a lightning storm.",
+      "The storm cut power in two neighborhoods.",
+      "After the storm, the sky cleared completely."
+    ],
+    "chunk": "during a lightning storm"
+  },
+  {
+    "id": "w065",
+    "word": "eagle",
+    "translationFr": "aigle",
+    "phonetic": "/ˈiːɡəl/",
+    "category": "animals",
+    "level": "A2",
+    "examples": [
+      "An eagle flew high above the mountain ridge.",
+      "She watched the eagle with binoculars.",
+      "The drone avoids nests where an eagle lives."
+    ],
+    "chunk": "high above the ridge"
+  },
+  {
+    "id": "w066",
+    "word": "dolphin",
+    "translationFr": "dauphin",
+    "phonetic": "/ˈdɑːlfɪn/",
+    "category": "animals",
+    "level": "A2",
+    "examples": [
+      "A dolphin uses sound waves like sonar.",
+      "We saw a dolphin near the harbor boat.",
+      "Dolphins communicate with clicks and whistles."
+    ],
+    "chunk": "use sound waves"
+  },
+  {
+    "id": "w067",
+    "word": "bee",
+    "translationFr": "abeille",
+    "phonetic": "/biː/",
+    "category": "animals",
+    "level": "A1",
+    "examples": [
+      "Smart hives track how many bees leave daily.",
+      "A bee landed on the yellow flower.",
+      "Honey bees play a vital role in nature."
+    ],
+    "chunk": "play a vital role"
+  },
+  {
+    "id": "w068",
+    "word": "owl",
+    "translationFr": "hibou / chouette",
+    "phonetic": "/aʊl/",
+    "category": "animals",
+    "level": "A2",
+    "examples": [
+      "An owl hunts quietly at night.",
+      "We heard an owl in the park trees.",
+      "Night-owl learners sometimes prefer evening study."
+    ],
+    "chunk": "quietly at night"
+  },
+  {
+    "id": "w069",
+    "word": "between",
+    "translationFr": "entre (deux éléments)",
+    "phonetic": "/bɪˈtwiːn/",
+    "category": "prepositions",
+    "level": "A1",
+    "examples": [
+      "Connect the resistor between pin 2 and ground.",
+      "The café is between the bank and the library.",
+      "Leave five millimeters between the tracks."
+    ],
+    "chunk": "between pin 2 and ground"
+  },
+  {
+    "id": "w070",
+    "word": "through",
+    "translationFr": "à travers",
+    "phonetic": "/θruː/",
+    "category": "prepositions",
+    "level": "A2",
+    "examples": [
+      "Data travels through the fiber-optic cable.",
+      "Walk through the main gate to find building C.",
+      "Current flows through the closed switch."
+    ],
+    "chunk": "travel through the cable"
+  },
+  {
+    "id": "w071",
+    "word": "across",
+    "translationFr": "d'un côté à l'autre de",
+    "phonetic": "/əˈkrɔːs/",
+    "category": "prepositions",
+    "level": "A2",
+    "examples": [
+      "Measure the voltage across the capacitor.",
+      "Walk across the street carefully.",
+      "Signals spread across the entire campus."
+    ],
+    "chunk": "walk across the street"
+  },
+  {
+    "id": "w072",
+    "word": "within",
+    "translationFr": "dans / en moins de",
+    "phonetic": "/wɪˈðɪn/",
+    "category": "prepositions",
+    "level": "B1",
+    "examples": [
+      "Reply to the alert within five minutes.",
+      "Keep all components within the board outline.",
+      "The device boots up within two seconds."
+    ],
+    "chunk": "reply within five minutes"
+  },
+  {
+    "id": "w073",
+    "word": "despite",
+    "translationFr": "malgré",
+    "phonetic": "/dɪˈspaɪt/",
+    "category": "prepositions",
+    "level": "B1",
+    "examples": [
+      "The link stayed stable despite the rain.",
+      "He finished the session despite feeling tired.",
+      "Despite the noise, the filter recovered the signal."
+    ],
+    "chunk": "despite feeling tired"
+  },
+  {
+    "id": "w074",
+    "word": "toward",
+    "translationFr": "vers / en direction de",
+    "phonetic": "/tɔːrd/",
+    "category": "prepositions",
+    "level": "B1",
+    "examples": [
+      "Point the directional antenna toward the tower.",
+      "Each day moves you closer toward B1.",
+      "Walk toward the north exit after class."
+    ],
+    "chunk": "move closer toward B1"
+  },
+  {
+    "id": "w075",
+    "word": "average",
+    "translationFr": "moyen / moyenne",
+    "phonetic": "/ˈævərɪdʒ/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "The average latency was twenty milliseconds.",
+      "Calculate the average current over one hour.",
+      "Above-average consistency beats cramming."
+    ],
+    "chunk": "above-average consistency"
+  },
+  {
+    "id": "w076",
+    "word": "careful",
+    "translationFr": "prudent / attentif",
+    "phonetic": "/ˈkerfəl/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Be careful with hot soldering tips.",
+      "A careful reading catches grammar slips.",
+      "She is very careful when wiring batteries."
+    ],
+    "chunk": "be careful with details"
+  },
+  {
+    "id": "w077",
+    "word": "daily",
+    "translationFr": "quotidien",
+    "phonetic": "/ˈdeɪli/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "The pharmacy is open daily, including Sundays.",
+      "She checks the bus times every morning.",
+      "The sensor logs daily rainfall totals."
+    ],
+    "chunk": "a daily 25-minute block"
+  },
+  {
+    "id": "w078",
+    "word": "empty",
+    "translationFr": "vide",
+    "phonetic": "/ˈempti/",
+    "category": "adjectives",
+    "level": "A1",
+    "examples": [
+      "The memory buffer is empty right now.",
+      "Do not leave the justification field empty.",
+      "Recycle the empty plastic bottle."
+    ],
+    "chunk": "an empty memory buffer"
+  },
+  {
+    "id": "w079",
+    "word": "familiar",
+    "translationFr": "familier",
+    "phonetic": "/fəˈmɪliər/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "These English patterns soon feel familiar.",
+      "Are you familiar with MQTT brokers?",
+      "His face looked familiar from the seminar."
+    ],
+    "chunk": "soon feel familiar"
+  },
+  {
+    "id": "w080",
+    "word": "helpful",
+    "translationFr": "utile / serviable",
+    "phonetic": "/ˈhelpfəl/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "A street map is helpful when you visit a new city.",
+      "Adding diagrams makes reports more helpful.",
+      "The lab assistant was very helpful today."
+    ],
+    "chunk": "give helpful rules"
+  },
+  {
+    "id": "w081",
+    "word": "figure out",
+    "chunk": "figure out the issue",
+    "translationFr": "comprendre / résoudre",
+    "phonetic": "/ˈfɪɡjər aʊt/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "We need to figure out why the audio stopped.",
+      "Did you figure out the bug in the script?",
+      "Take ten minutes to figure out the pattern."
+    ]
+  },
+  {
+    "id": "w082",
+    "word": "end up",
+    "chunk": "end up speaking fluently",
+    "translationFr": "finir par (se retrouver à)",
+    "phonetic": "/end ʌp/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "If you practice daily, you will end up speaking naturally.",
+      "We took the wrong bus and ended up downtown.",
+      "We ended up taking a later train."
+    ]
+  },
+  {
+    "id": "w083",
+    "word": "get used to",
+    "chunk": "get used to speaking fast",
+    "translationFr": "s'habituer à",
+    "phonetic": "/ɡet juːst tuː/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "You will quickly get used to natural English speed.",
+      "I got used to waking up at six thirty.",
+      "She is getting used to thinking directly in English."
+    ]
+  },
+  {
+    "id": "w084",
+    "word": "look forward to",
+    "chunk": "look forward to meeting you",
+    "translationFr": "avoir hâte de",
+    "phonetic": "/lʊk ˈfɔːrwərd tuː/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "I look forward to seeing my cousins this summer.",
+      "We look forward to testing the sensor outdoors.",
+      "He looks forward to speaking with international clients."
+    ]
+  },
+  {
+    "id": "w085",
+    "word": "put off",
+    "chunk": "stop putting off practice",
+    "translationFr": "reporter / remettre à plus tard",
+    "phonetic": "/pʊt ɒf/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Never put off today’s session until tomorrow.",
+      "They put off the field trip because of heavy rain.",
+      "Stop putting off difficult conversations in English."
+    ]
+  },
+  {
+    "id": "w086",
+    "word": "carry out",
+    "chunk": "carry out a quick test",
+    "translationFr": "effectuer / mener à bien",
+    "phonetic": "/ˈkæri aʊt/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "We will carry out a range test tomorrow morning.",
+      "The team carried out three checks before launch.",
+      "Carry out one speaking drill every day."
+    ]
+  },
+  {
+    "id": "w087",
+    "word": "find out",
+    "chunk": "find out what happened",
+    "translationFr": "découvrir / apprendre",
+    "phonetic": "/faɪnd aʊt/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "Check the logs to find out what went wrong.",
+      "I just found out that the train leaves earlier.",
+      "Listen closely to find out what she decided."
+    ]
+  },
+  {
+    "id": "w088",
+    "word": "work out",
+    "chunk": "work out a solution",
+    "translationFr": "résoudre / fonctionner / faire du sport",
+    "phonetic": "/wɜːrk aʊt/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Everything will work out if you stay consistent.",
+      "Can we work out a cleaner schedule for next week?",
+      "He works out at the gym before breakfast."
+    ]
+  },
+  {
+    "id": "w089",
+    "word": "run out of",
+    "chunk": "run out of battery",
+    "translationFr": "tomber à court de",
+    "phonetic": "/rʌn aʊt əv/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "My phone ran out of power during the call.",
+      "We are running out of time for the demo.",
+      "Never run out of water on a long hike."
+    ]
+  },
+  {
+    "id": "w090",
+    "word": "turn out",
+    "chunk": "turn out well",
+    "translationFr": "s'avérer / tourner bien",
+    "phonetic": "/tɜːrn aʊt/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "The oral test turned out easier than I expected.",
+      "It turns out the loose wire caused the error.",
+      "The small restaurant turned out to be excellent."
+    ]
+  },
+  {
+    "id": "w091",
+    "word": "deal with",
+    "chunk": "deal with an urgent issue",
+    "translationFr": "gérer / faire face à",
+    "phonetic": "/diːl wɪð/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Engineers deal with tight deadlines every week.",
+      "How do you deal with stress before an interview?",
+      "Stay calm and deal with one problem at a time."
+    ]
+  },
+  {
+    "id": "w092",
+    "word": "catch up",
+    "chunk": "catch up on missed lessons",
+    "translationFr": "rattraper son retard / prendre des nouvelles",
+    "phonetic": "/kætʃ ʌp/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Use the weekend to catch up on overdue cards.",
+      "Let us grab coffee and catch up soon.",
+      "I walked faster to catch up with the group."
+    ]
+  },
+  {
+    "id": "w093",
+    "word": "show up",
+    "chunk": "show up every morning",
+    "translationFr": "se présenter / apparaître",
+    "phonetic": "/ʃoʊ ʌp/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Half of fluency is just showing up every day.",
+      "He showed up ten minutes early for the meeting.",
+      "The same mistake showed up in both reports."
+    ]
+  },
+  {
+    "id": "w094",
+    "word": "break down",
+    "chunk": "break down a big goal",
+    "translationFr": "tomber en panne / décomposer",
+    "phonetic": "/breɪk daʊn/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Let us break down the costs before we choose a supplier.",
+      "Our lab printer broke down right before printing.",
+      "Let us break down this long sentence together."
+    ]
+  },
+  {
+    "id": "w095",
+    "word": "set up",
+    "chunk": "set up the system",
+    "translationFr": "installer / configurer / mettre en place",
+    "phonetic": "/set ʌp/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "I set up my alarm for six thirty every morning.",
+      "We set up a private Wi-Fi router in the lab.",
+      "Who will set up the projector for the presentation?"
+    ]
+  },
+  {
+    "id": "w096",
+    "word": "pick up",
+    "chunk": "pick up new expressions",
+    "translationFr": "apprendre sur le tas / récupérer",
+    "phonetic": "/pɪk ʌp/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "You naturally pick up idioms when you listen daily.",
+      "Can you pick up the package from reception?",
+      "She picked up English quickly during her internship."
+    ]
+  },
+  {
+    "id": "w097",
+    "word": "keep up",
+    "chunk": "keep up the steady pace",
+    "translationFr": "maintenir le rythme / suivre",
+    "phonetic": "/kiːp ʌp/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Keep up the great momentum for thirty days!",
+      "Please slow down so everyone can keep up.",
+      "He runs fast and I can barely keep up."
+    ]
+  },
+  {
+    "id": "w098",
+    "word": "give up",
+    "chunk": "never give up",
+    "translationFr": "abandonner",
+    "phonetic": "/ɡɪv ʌp/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "Never give up when a grammar rule feels tricky.",
+      "She refused to give up after failing once.",
+      "He gave up smoking last year."
+    ]
+  },
+  {
+    "id": "w099",
+    "word": "take over",
+    "chunk": "take over the project",
+    "translationFr": "prendre le relais / reprendre",
+    "phonetic": "/teɪk ˈoʊvər/",
+    "category": "expressions",
+    "level": "B2",
+    "examples": [
+      "Sarah will take over the afternoon support shift.",
+      "Automated scripts took over the boring checks.",
+      "I can take over the hardware section if needed."
+    ]
+  },
+  {
+    "id": "w100",
+    "word": "look into",
+    "chunk": "look into the problem",
+    "translationFr": "examiner / enquêter sur",
+    "phonetic": "/lʊk ˈɪntuː/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "The committee will look into the cause of the power cut.",
+      "We will look into the server crash right away.",
+      "Thanks for looking into that billing question."
+    ]
+  },
+  {
+    "id": "w101",
+    "word": "come up with",
+    "chunk": "come up with an idea",
+    "translationFr": "trouver / proposer (une idée)",
+    "phonetic": "/kʌm ʌp wɪð/",
+    "category": "expressions",
+    "level": "B2",
+    "examples": [
+      "We need to come up with a simpler design.",
+      "She came up with three great examples in class.",
+      "Can you come up with a faster backup plan?"
+    ]
+  },
+  {
+    "id": "w102",
+    "word": "get along with",
+    "chunk": "get along with teammates",
+    "translationFr": "bien s'entendre avec",
+    "phonetic": "/ɡet əˈlɒŋ wɪð/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "I get along really well with my project partners.",
+      "Do you get along with your new manager?",
+      "Good listening helps you get along with everyone."
+    ]
+  },
+  {
+    "id": "w103",
+    "word": "make sure",
+    "chunk": "make sure it works",
+    "translationFr": "s'assurer que",
+    "phonetic": "/meɪk ʃʊr/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "Make sure the switch is off before soldering.",
+      "Check your notes to make sure you understood.",
+      "I always make sure my alarm volume is high."
+    ]
+  },
+  {
+    "id": "w104",
+    "word": "take care of",
+    "chunk": "take care of the details",
+    "translationFr": "s'occuper de",
+    "phonetic": "/teɪk ker əv/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "I will take care of the slides before noon.",
+      "Take care of your sleep if you want strong memory.",
+      "Who is taking care of the lab keys today?"
+    ]
+  },
+  {
+    "id": "w105",
+    "word": "by the way",
+    "chunk": "by the way, did you notice",
+    "translationFr": "au fait / à propos",
+    "phonetic": "/baɪ ðə weɪ/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "By the way, your pronunciation sounded much clearer today.",
+      "By the way, did you upload the new firmware?",
+      "The report is ready; by the way, check page three."
+    ]
+  },
+  {
+    "id": "w106",
+    "word": "in fact",
+    "chunk": "in fact, it gets easier",
+    "translationFr": "en fait / à vrai dire",
+    "phonetic": "/ɪn fækt/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "I thought it was hard; in fact, it took five minutes.",
+      "In fact, the museum is free on the first Sunday of each month.",
+      "He looks quiet, but in fact he leads two teams."
+    ]
+  },
+  {
+    "id": "w107",
+    "word": "right away",
+    "chunk": "fix it right away",
+    "translationFr": "tout de suite / immédiatement",
+    "phonetic": "/raɪt əˈweɪ/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "When the alarm rings, answer one card right away.",
+      "I noticed the loose wire and fixed it right away.",
+      "Call me right away if the gateway drops offline."
+    ]
+  },
+  {
+    "id": "w108",
+    "word": "sooner or later",
+    "chunk": "sooner or later it clicks",
+    "translationFr": "tôt ou tard",
+    "phonetic": "/ˈsuːnər ɔːr ˈleɪtər/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Sooner or later, thinking in English becomes automatic.",
+      "Sooner or later we will need to upgrade the link.",
+      "Practice daily and fluency comes sooner or later."
+    ]
+  },
+  {
+    "id": "w109",
+    "word": "on purpose",
+    "chunk": "do it on purpose",
+    "translationFr": "exprès / volontairement",
+    "phonetic": "/ɒn ˈpɜːrpəs/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Did he leave that hint on purpose?",
+      "She knocked on the door on purpose to wake her brother.",
+      "I did not drop the board on purpose!"
+    ]
+  },
+  {
+    "id": "w110",
+    "word": "at least",
+    "chunk": "speak at least three turns",
+    "translationFr": "au moins",
+    "phonetic": "/æt liːst/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "Speak for at least twenty minutes every morning.",
+      "Bring at least two spare cables to the test.",
+      "At least we spotted the error before delivery."
+    ]
+  },
+  {
+    "id": "w111",
+    "word": "instead of",
+    "chunk": "speak instead of translating",
+    "translationFr": "au lieu de",
+    "phonetic": "/ɪnˈsted əv/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Speak directly instead of translating word for word.",
+      "Take the train instead of driving in heavy traffic.",
+      "Use clean connectors instead of repeating \"and\"."
+    ]
+  },
+  {
+    "id": "w112",
+    "word": "according to",
+    "chunk": "according to the logs",
+    "translationFr": "selon / d’après",
+    "phonetic": "/əˈkɔːrdɪŋ tuː/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "According to your score, you are ready for B1.",
+      "According to the manual, the sensor needs five volts.",
+      "Plan your morning according to your wake-up contract."
+    ]
+  },
+  {
+    "id": "w113",
+    "word": "as soon as",
+    "chunk": "start as soon as possible",
+    "translationFr": "dès que",
+    "phonetic": "/æz suːn æz/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "Start speaking as soon as the alarm rings.",
+      "Send the logs as soon as the upload finishes.",
+      "I will call you as soon as I arrive at the station."
+    ]
+  },
+  {
+    "id": "w114",
+    "word": "no matter",
+    "chunk": "no matter how busy",
+    "translationFr": "peu importe",
+    "phonetic": "/noʊ ˈmætər/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Keep your five-minute floor no matter how tired you feel.",
+      "No matter what happens, stay calm during the interview.",
+      "Ask questions no matter how small they seem."
+    ]
+  },
+  {
+    "id": "w115",
+    "word": "make sense",
+    "chunk": "that makes total sense",
+    "translationFr": "avoir du sens / être logique",
+    "phonetic": "/meɪk sens/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Now that you explain it, the rule makes total sense.",
+      "Does my explanation make sense to you?",
+      "It makes sense to review mistakes every morning."
+    ]
+  },
+  {
+    "id": "w116",
+    "word": "point out",
+    "chunk": "point out a mistake",
+    "translationFr": "signaler / faire remarquer",
+    "phonetic": "/pɔɪnt aʊt/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "The guide pointed out the entrance to the old fort.",
+      "She pointed out a tiny crack on the antenna.",
+      "Feel free to point out anything unclear in my report."
+    ]
+  },
+  {
+    "id": "w117",
+    "word": "turn down",
+    "chunk": "turn down an offer",
+    "translationFr": "refuser / baisser le volume",
+    "phonetic": "/tɜːrn daʊn/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Please turn down the music while I focus.",
+      "He turned down the job because the commute was long.",
+      "Never turn down a chance to speak English aloud."
+    ]
+  },
+  {
+    "id": "w118",
+    "word": "turn up",
+    "chunk": "turn up the volume",
+    "translationFr": "monter le son / apparaître",
+    "phonetic": "/tɜːrn ʌp/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Turn up the phone volume before setting your alarm.",
+      "My missing notebook finally turned up under my desk.",
+      "More students turned up for the workshop than planned."
+    ]
+  },
+  {
+    "id": "w119",
+    "word": "check out",
+    "chunk": "check out this example",
+    "translationFr": "jeter un œil à / vérifier",
+    "phonetic": "/tʃek aʊt/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "Check out the new café across from the station.",
+      "Let us check out the new robotics lab this afternoon.",
+      "We must check out of the hotel before eleven."
+    ]
+  },
+  {
+    "id": "w120",
+    "word": "hold on",
+    "chunk": "hold on a second",
+    "translationFr": "patienter / tenir bon",
+    "phonetic": "/hoʊld ɒn/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "Hold on a second while I plug in the microphone.",
+      "Hold on to your morning habit even on tough weeks.",
+      "Wait—hold on, let me check that number again."
+    ]
+  },
+  {
+    "id": "w121",
+    "word": "hang up",
+    "chunk": "hang up the phone",
+    "translationFr": "raccrocher",
+    "phonetic": "/hæŋ ʌp/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "Wait for confirmation before you hang up.",
+      "Oops, the signal dropped and the call hung up.",
+      "Say goodbye politely before hanging up."
+    ]
+  },
+  {
+    "id": "w122",
+    "word": "look up",
+    "chunk": "look up a phrase",
+    "translationFr": "chercher (dans un dico)",
+    "phonetic": "/lʊk ʌp/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "Use the built-in dictionary to look up a word.",
+      "Things are finally looking up after weeks of effort.",
+      "Look up from your notes when presenting your idea."
+    ]
+  },
+  {
+    "id": "w123",
+    "word": "go through",
+    "chunk": "go through the steps",
+    "translationFr": "passer par / parcourir / examiner",
+    "phonetic": "/ɡoʊ θruː/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Let us go through all five blocks step by step.",
+      "She went through her notes right before the pitch.",
+      "Every beginner goes through an awkward phase first."
+    ]
+  },
+  {
+    "id": "w124",
+    "word": "get rid of",
+    "chunk": "get rid of hesitation",
+    "translationFr": "se débarrasser de",
+    "phonetic": "/ɡet rɪd əv/",
+    "category": "expressions",
+    "level": "B2",
+    "examples": [
+      "Timed speaking drills get rid of hesitation.",
+      "We should get rid of those broken jumpers.",
+      "A good lid helps get rid of the smell in the fridge."
+    ]
+  },
+  {
+    "id": "w125",
+    "word": "in charge of",
+    "chunk": "be in charge of testing",
+    "translationFr": "être responsable de",
+    "phonetic": "/ɪn tʃɑːrdʒ əv/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Who is in charge of testing the new gateway?",
+      "I am in charge of presenting our demo on Friday.",
+      "She has been in charge of the team for two years."
+    ]
+  },
+  {
+    "id": "w126",
+    "word": "take advantage of",
+    "chunk": "take advantage of the commute",
+    "translationFr": "profiter de / tirer parti de",
+    "phonetic": "/teɪk ədˈvæntɪdʒ əv/",
+    "category": "expressions",
+    "level": "B2",
+    "examples": [
+      "Take advantage of your morning energy to speak English.",
+      "We took advantage of the clear sky to test outdoors.",
+      "Take advantage of every real conversation opportunity."
+    ]
+  },
+  {
+    "id": "w127",
+    "word": "on time",
+    "chunk": "finish on time",
+    "translationFr": "à l’heure",
+    "phonetic": "/ɒn taɪm/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "Our morning train always arrives right on time.",
+      "The flight arrived on time despite the heavy rain.",
+      "Thanks for sending the schematics on time."
+    ]
+  },
+  {
+    "id": "w128",
+    "word": "in time",
+    "chunk": "arrive just in time",
+    "translationFr": "à temps (avant la limite)",
+    "phonetic": "/ɪn taɪm/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "We caught the mistake just in time before shipping.",
+      "I arrived in time to hear the opening question.",
+      "Will the parts arrive in time for Tuesday’s lab?"
+    ]
+  },
+  {
+    "id": "w129",
+    "word": "get back to",
+    "chunk": "get back to work",
+    "translationFr": "revenir à / recontacter",
+    "phonetic": "/ɡet bæk tuː/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Let us get back to the main question.",
+      "I will check the specs and get back to you soon.",
+      "After a short rest day, get back to your streak."
+    ]
+  },
+  {
+    "id": "w130",
+    "word": "pay attention to",
+    "chunk": "pay attention to endings",
+    "translationFr": "faire attention à",
+    "phonetic": "/peɪ əˈtenʃən tuː/",
+    "category": "expressions",
+    "level": "A2",
+    "examples": [
+      "Pay attention to -ed and -s endings when speaking.",
+      "Pay attention to the speaker’s tone during listening.",
+      "Drivers must pay attention to road signs in fog."
+    ]
+  },
+  {
+    "id": "w131",
+    "word": "be used to",
+    "chunk": "be used to natural speed",
+    "translationFr": "être habitué à",
+    "phonetic": "/biː juːst tuː/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "It took me a month to get used to the early train.",
+      "I am used to reading datasheets in English now.",
+      "She is used to working in an international team."
+    ]
+  },
+  {
+    "id": "w132",
+    "word": "would rather",
+    "chunk": "would rather speak aloud",
+    "translationFr": "préférer (faire)",
+    "phonetic": "/wʊd ˈræðər/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "I would rather speak for three minutes than fill worksheets.",
+      "Would you rather meet at nine or ten?",
+      "They would rather test locally before deploying online."
+    ]
+  },
+  {
+    "id": "w133",
+    "word": "had better",
+    "chunk": "you had better back up",
+    "translationFr": "tu ferais mieux de",
+    "phonetic": "/hæd ˈbetər/",
+    "category": "expressions",
+    "level": "B2",
+    "examples": [
+      "You had better save your code before rebooting.",
+      "We had better leave now or we will miss the bus.",
+      "You had better speak slowly on that tricky sound."
+    ]
+  },
+  {
+    "id": "w134",
+    "word": "even though",
+    "chunk": "even though it felt fast",
+    "translationFr": "bien que / même si",
+    "phonetic": "/ˈiːvən ðoʊ/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "I understood the main point even though he spoke fast.",
+      "She kept speaking even though she felt nervous.",
+      "Even though the test was tough, he stayed calm."
+    ]
+  },
+  {
+    "id": "w135",
+    "word": "as long as",
+    "chunk": "as long as you speak daily",
+    "translationFr": "tant que / à condition que",
+    "phonetic": "/æz lɒŋ æz/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "You can borrow my umbrella as long as you bring it back tomorrow.",
+      "Borrow my multimeter as long as you return it tonight.",
+      "As long as the signal holds, the sensor keeps logging."
+    ]
+  },
+  {
+    "id": "w136",
+    "word": "in terms of",
+    "chunk": "in terms of fluency",
+    "translationFr": "en termes de",
+    "phonetic": "/ɪn tɜːrmz əv/",
+    "category": "expressions",
+    "level": "B2",
+    "examples": [
+      "In terms of clarity, your sentences are much stronger.",
+      "Compare both boards in terms of power and price.",
+      "In terms of price, the smaller room is the better option."
+    ]
+  },
+  {
+    "id": "w137",
+    "word": "on the other hand",
+    "chunk": "on the other hand, Wi-Fi is faster",
+    "translationFr": "d’un autre côté",
+    "phonetic": "/ɒn ði ˈʌðər hænd/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "LoRa reaches far; on the other hand, Wi-Fi carries video.",
+      "Morning sessions feel hard; on the other hand, your evening is free.",
+      "On the other hand, speaking fast hides small grammar slips."
+    ]
+  },
+  {
+    "id": "w138",
+    "word": "for instance",
+    "chunk": "for instance, use contractions",
+    "translationFr": "par exemple",
+    "phonetic": "/fɔːr ˈɪnstəns/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Try using real contractions—for instance, say \"I’m gonna\".",
+      "Many irregular verbs change—for instance, go becomes went.",
+      "Protect outdoor sensors from moisture—for instance, seal the lid."
+    ]
+  },
+  {
+    "id": "w139",
+    "word": "in order to",
+    "chunk": "practice aloud in order to improve",
+    "translationFr": "afin de / pour",
+    "phonetic": "/ɪn ˈɔːrdər tuː/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "Repeat full chunks in order to build muscle memory.",
+      "We added shielding in order to stop interference.",
+      "Set one fixed time in order to avoid excuses."
+    ]
+  },
+  {
+    "id": "w140",
+    "word": "as a result",
+    "chunk": "as a result, you speak smoothly",
+    "translationFr": "par conséquent / en conséquence",
+    "phonetic": "/æz ə rɪˈzʌlt/",
+    "category": "expressions",
+    "level": "B1",
+    "examples": [
+      "You review mistakes daily; as a result, they disappear.",
+      "The cable loosened; as a result, packet loss spiked.",
+      "She spoke every morning, and as a result she passed B1."
+    ]
+  },
+  {
+    "id": "w141",
+    "word": "however",
+    "chunk": "however, we tested again",
+    "translationFr": "cependant / toutefois",
+    "phonetic": "/haʊˈevər/",
+    "category": "linking",
+    "level": "B1",
+    "examples": [
+      "The code compiled cleanly; however, the sensor stayed silent.",
+      "I wanted to walk; however, the rain was too heavy.",
+      "Try to arrive early; however, call us if delayed."
+    ]
+  },
+  {
+    "id": "w142",
+    "word": "therefore",
+    "chunk": "therefore, we switched plans",
+    "translationFr": "donc / par conséquent",
+    "phonetic": "/ˈðerfɔːr/",
+    "category": "linking",
+    "level": "B1",
+    "examples": [
+      "Latency doubled; therefore, we changed the radio channel.",
+      "The coastal road was flooded; therefore, we took the inland route.",
+      "The road flooded; therefore, the bus took another route."
+    ]
+  },
+  {
+    "id": "w143",
+    "word": "although",
+    "chunk": "although the room was noisy",
+    "translationFr": "bien que",
+    "phonetic": "/ɔːlˈðoʊ/",
+    "category": "linking",
+    "level": "B1",
+    "examples": [
+      "Although the road was narrow, the bus passed safely.",
+      "Although the battery looked small, it ran all week.",
+      "He went running although the weather was cold."
+    ]
+  },
+  {
+    "id": "w144",
+    "word": "meanwhile",
+    "chunk": "meanwhile, the logs uploaded",
+    "translationFr": "pendant ce temps",
+    "phonetic": "/ˈmiːnwaɪl/",
+    "category": "linking",
+    "level": "B1",
+    "examples": [
+      "Bake the PCB mount; meanwhile, inspect the firmware.",
+      "The children played outside; meanwhile, their parents prepared dinner.",
+      "Wait by the gate; meanwhile, I will grab our passes."
+    ]
+  },
+  {
+    "id": "w145",
+    "word": "furthermore",
+    "chunk": "furthermore, it saves energy",
+    "translationFr": "de plus / en outre",
+    "phonetic": "/ˈfɜːrðərmɔːr/",
+    "category": "linking",
+    "level": "B2",
+    "examples": [
+      "Deep sleep extends life; furthermore, it lowers heat.",
+      "Daily drills build speed; furthermore, they fix grammar.",
+      "The studio is quiet; furthermore, it sits near the station."
+    ]
+  },
+  {
+    "id": "w146",
+    "word": "moreover",
+    "chunk": "moreover, the link is secure",
+    "translationFr": "de plus / qui plus est",
+    "phonetic": "/mɔːrˈoʊvər/",
+    "category": "linking",
+    "level": "B2",
+    "examples": [
+      "The board is cheap; moreover, it includes built-in Wi-Fi.",
+      "Her answer was accurate; moreover, her accent was natural.",
+      "Reading helps vocab; moreover, speaking locks it in."
+    ]
+  },
+  {
+    "id": "w147",
+    "word": "otherwise",
+    "chunk": "otherwise, you lose momentum",
+    "translationFr": "sinon / autrement",
+    "phonetic": "/ˈʌðərwaɪz/",
+    "category": "linking",
+    "level": "B1",
+    "examples": [
+      "Use your five-minute floor; otherwise, the habit breaks.",
+      "Double-check polarity; otherwise, the chip will overheat.",
+      "Leave ten minutes early; otherwise, traffic will delay you."
+    ]
+  },
+  {
+    "id": "w148",
+    "word": "unless",
+    "chunk": "unless the sensor fails",
+    "translationFr": "à moins que",
+    "phonetic": "/ənˈles/",
+    "category": "linking",
+    "level": "B1",
+    "examples": [
+      "The picnic will be pleasant unless it rains.",
+      "We will test outside unless it starts pouring rain.",
+      "Plants will wilt unless they receive enough water."
+    ]
+  },
+  {
+    "id": "w149",
+    "word": "whether",
+    "chunk": "whether it rains or shines",
+    "translationFr": "si / que ce soit",
+    "phonetic": "/ˈweðər/",
+    "category": "linking",
+    "level": "B1",
+    "examples": [
+      "Tell me whether the new firmware solved the crash.",
+      "The match will continue whether it rains or shines.",
+      "Check whether pin 4 carries three or five volts."
+    ]
+  },
+  {
+    "id": "w150",
+    "word": "nevertheless",
+    "chunk": "nevertheless, we delivered on time",
+    "translationFr": "néanmoins",
+    "phonetic": "/ˌnevərðəˈles/",
+    "category": "linking",
+    "level": "B2",
+    "examples": [
+      "The demo was tricky; nevertheless, our team succeeded.",
+      "I missed a word; nevertheless, I finished the sentence.",
+      "Winter mornings are dark; nevertheless, the alarm wins."
+    ]
+  },
+  {
+    "id": "w151",
+    "word": "eventually",
+    "chunk": "eventually it becomes automatic",
+    "translationFr": "finalement / à la longue",
+    "phonetic": "/ɪˈventʃuəli/",
+    "category": "linking",
+    "level": "B1",
+    "examples": [
+      "Eventually, you stop translating French in your head.",
+      "We tested five antennas and eventually chose the loop.",
+      "After several attempts, she eventually found the right address."
+    ]
+  },
+  {
+    "id": "w152",
+    "word": "actually",
+    "chunk": "actually, it means the opposite",
+    "translationFr": "en fait / à vrai dire",
+    "phonetic": "/ˈæktʃuəli/",
+    "category": "linking",
+    "level": "A2",
+    "examples": [
+      "\"Actually\" is a false friend: it never means actuellement!",
+      "I thought it was broken, but actually it was unplugged.",
+      "Do you actually use English at work every week?"
+    ]
+  },
+  {
+    "id": "w153",
+    "word": "especially",
+    "chunk": "especially during spoken drills",
+    "translationFr": "en particulier / surtout",
+    "phonetic": "/ɪˈspeʃəli/",
+    "category": "linking",
+    "level": "A2",
+    "examples": [
+      "Contractions matter, especially in fast spoken English.",
+      "The park is especially beautiful in spring.",
+      "Check spelling carefully, especially on irregular verbs."
+    ]
+  },
+  {
+    "id": "w154",
+    "word": "probably",
+    "chunk": "it will probably work",
+    "translationFr": "probablement",
+    "phonetic": "/ˈprɑːbəbli/",
+    "category": "linking",
+    "level": "A2",
+    "examples": [
+      "You will probably finish earlier if you stay focused.",
+      "That loose wire is probably causing the reset.",
+      "We will probably meet at the workshop around two."
+    ]
+  },
+  {
+    "id": "w155",
+    "word": "recently",
+    "chunk": "I recently started speaking",
+    "translationFr": "récemment",
+    "phonetic": "/ˈriːsəntli/",
+    "category": "linking",
+    "level": "B1",
+    "examples": [
+      "Have you recently tested your spoken speed?",
+      "I recently upgraded our lab gateway to LoRaWAN.",
+      "She recently moved closer to the university campus."
+    ]
+  },
+  {
+    "id": "w156",
+    "word": "already",
+    "chunk": "already finished today",
+    "translationFr": "déjà",
+    "phonetic": "/ɔːlˈredi/",
+    "category": "linking",
+    "level": "A2",
+    "examples": [
+      "When I opened the file, she had already fixed it.",
+      "I have already booked a table for six.",
+      "Is the technician already back from lunch?"
+    ]
+  },
+  {
+    "id": "w157",
+    "word": "instead",
+    "chunk": "choose active recall instead",
+    "translationFr": "à la place / plutôt",
+    "phonetic": "/ɪnˈsted/",
+    "category": "linking",
+    "level": "A2",
+    "examples": [
+      "We took the quieter road instead.",
+      "The elevator was out, so we took the stairs instead.",
+      "Do not memorize isolated words; learn short chunks instead."
+    ]
+  },
+  {
+    "id": "w158",
+    "word": "besides",
+    "chunk": "besides, it only takes 5 minutes",
+    "translationFr": "d’ailleurs / en plus de",
+    "phonetic": "/bɪˈsaɪdz/",
+    "category": "linking",
+    "level": "B1",
+    "examples": [
+      "Besides electronics, we cover daily workplace English.",
+      "I need rest; besides, my streak already counts a joker.",
+      "Who else is joining the call besides Mark?"
+    ]
+  },
+  {
+    "id": "w159",
+    "word": "whenever",
+    "chunk": "whenever you hesitate",
+    "translationFr": "chaque fois que / quand tu veux",
+    "phonetic": "/wenˈevər/",
+    "category": "linking",
+    "level": "B1",
+    "examples": [
+      "Whenever I visit my aunt, she makes fresh bread.",
+      "The bell rings whenever someone opens the shop door.",
+      "Call our support line whenever the alert flashes red."
+    ]
+  },
+  {
+    "id": "w160",
+    "word": "while",
+    "chunk": "while listening at natural speed",
+    "translationFr": "pendant que / tandis que",
+    "phonetic": "/waɪl/",
+    "category": "linking",
+    "level": "A2",
+    "examples": [
+      "Notice key nouns while listening to fast audio.",
+      "He soldered the pins while I checked the schematic.",
+      "Keep calm while answering the 12-second reflex drill."
+    ]
+  },
+  {
+    "id": "w161",
+    "word": "since",
+    "chunk": "since you already know A2",
+    "translationFr": "puisque / depuis",
+    "phonetic": "/sɪns/",
+    "category": "linking",
+    "level": "A2",
+    "examples": [
+      "Since you passed Level 1, audio speed increases slightly.",
+      "I have practiced every morning since Monday.",
+      "Since the server is offline, local storage saves your turn."
+    ]
+  },
+  {
+    "id": "w162",
+    "word": "because of",
+    "chunk": "delayed because of noise",
+    "translationFr": "à cause de",
+    "phonetic": "/bɪˈkɒz əv/",
+    "category": "linking",
+    "level": "A2",
+    "examples": [
+      "Packets dropped because of thick concrete walls.",
+      "We moved inside because of the afternoon storm.",
+      "Progress slows down because of irregular habits."
+    ]
+  },
+  {
+    "id": "w163",
+    "word": "even if",
+    "chunk": "even if you make mistakes",
+    "translationFr": "même si (hypothèse)",
+    "phonetic": "/ˈiːvən ɪf/",
+    "category": "linking",
+    "level": "B1",
+    "examples": [
+      "Keep speaking even if you make small grammar slips.",
+      "Even if the Wi-Fi drops, your local session works.",
+      "Even if the train is late, we can wait at the café."
+    ]
+  },
+  {
+    "id": "w164",
+    "word": "overall",
+    "chunk": "overall, great improvement",
+    "translationFr": "dans l’ensemble / globalement",
+    "phonetic": "/ˌoʊvərˈɔːl/",
+    "category": "linking",
+    "level": "B1",
+    "examples": [
+      "Overall, the neighbourhood is quiet and easy to explore.",
+      "Overall, we enjoyed the trip despite the rain.",
+      "The prototype looks simple, yet overall it performs great."
+    ]
+  },
+  {
+    "id": "w165",
+    "word": "achieve",
+    "chunk": "achieve your daily goal",
+    "translationFr": "atteindre / accomplir",
+    "phonetic": "/əˈtʃiːv/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Small daily wins help you achieve fluent speaking.",
+      "Did your team achieve the latency target?",
+      "Consistent habits achieve more than rare marathons."
+    ]
+  },
+  {
+    "id": "w166",
+    "word": "adapt",
+    "chunk": "adapt to natural speed",
+    "translationFr": "s'adapter à",
+    "phonetic": "/əˈdæpt/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Your ear adapts quickly when you listen at 1.1x speed.",
+      "Good engineers adapt designs to field conditions.",
+      "It took one week to adapt to the new morning alarm."
+    ]
+  },
+  {
+    "id": "w167",
+    "word": "agree",
+    "chunk": "agree on the plan",
+    "translationFr": "être d’accord",
+    "phonetic": "/əˈɡriː/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Always say \"I agree\" — never \"I am agree\"!",
+      "Do you agree with the new plan for the town square?",
+      "Both teams agreed to launch the trial on Monday."
+    ]
+  },
+  {
+    "id": "w168",
+    "word": "allow",
+    "chunk": "allow enough time",
+    "translationFr": "permettre / autoriser",
+    "phonetic": "/əˈlaʊ/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Allow twenty-five uninterrupted minutes each morning.",
+      "This mode does not allow careless distractions.",
+      "Does the protocol allow custom packet headers?"
+    ]
+  },
+  {
+    "id": "w169",
+    "word": "announce",
+    "chunk": "announce the results",
+    "translationFr": "annoncer",
+    "phonetic": "/əˈnaʊns/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "The radio station will announce the results tomorrow.",
+      "They announced a new public transit line yesterday.",
+      "Wait until the test finishes before announcing success."
+    ]
+  },
+  {
+    "id": "w170",
+    "word": "apologize",
+    "chunk": "apologize for the delay",
+    "translationFr": "s'excuser",
+    "phonetic": "/əˈpɑːlədʒaɪz/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "I apologize for replying late to your email.",
+      "Always apologize politely when interrupting a speaker.",
+      "She apologized for forgetting the power adapter."
+    ]
+  },
+  {
+    "id": "w171",
+    "word": "apply",
+    "chunk": "apply the grammar rule",
+    "translationFr": "appliquer / postuler",
+    "phonetic": "/əˈplaɪ/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "The judge applied the same rule to both cases.",
+      "He applied for an engineering role in Dublin.",
+      "Never apply voltage above five volts on this pin."
+    ]
+  },
+  {
+    "id": "w172",
+    "word": "arrange",
+    "chunk": "arrange a short call",
+    "translationFr": "organiser / planifier",
+    "phonetic": "/əˈreɪndʒ/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Let us arrange a quick stand-up meeting at nine.",
+      "Arrange the words in natural English order.",
+      "She arranged all components neatly on the tray."
+    ]
+  },
+  {
+    "id": "w173",
+    "word": "attend",
+    "chunk": "attend the morning briefing",
+    "translationFr": "assister à (faux ami)",
+    "phonetic": "/əˈtend/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Attend every scheduled session without skipping.",
+      "Remember: \"attend\" means assister à, not attendre!",
+      "Thirty students attended the IoT seminar."
+    ]
+  },
+  {
+    "id": "w174",
+    "word": "believe",
+    "chunk": "believe in daily reps",
+    "translationFr": "croire",
+    "phonetic": "/bɪˈliːv/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "I believe that thirty days of speaking changes everything.",
+      "Do you believe that message came from the sensor?",
+      "She believed in steady practice over cramming."
+    ]
+  },
+  {
+    "id": "w175",
+    "word": "borrow",
+    "chunk": "borrow a spare cable",
+    "translationFr": "emprunter",
+    "phonetic": "/ˈbɑːroʊ/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Can I borrow your multimeter for ten minutes?",
+      "Never forget to return tools you borrow from the lab.",
+      "I borrowed three English audiobooks from the library."
+    ]
+  },
+  {
+    "id": "w176",
+    "word": "choose",
+    "chunk": "choose the clear phrase",
+    "translationFr": "choisir",
+    "phonetic": "/tʃuːz/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Choose the natural spoken reply under twelve seconds.",
+      "Yesterday we chose the lighter plastic housing.",
+      "Students can choose between general and tech tracks."
+    ]
+  },
+  {
+    "id": "w177",
+    "word": "complain",
+    "chunk": "complain about noise",
+    "translationFr": "se plaindre",
+    "phonetic": "/kəmˈpleɪn/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Neighbors complained about the loud workshop fan.",
+      "Instead of complaining, fix the weak link first.",
+      "Users rarely complain when latency stays under 30 ms."
+    ]
+  },
+  {
+    "id": "w178",
+    "word": "confirm",
+    "chunk": "confirm the time slot",
+    "translationFr": "confirmer",
+    "phonetic": "/kənˈfɜːrm/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Confirm your bedtime check before going to sleep.",
+      "Please confirm whether the gateway received packet 12.",
+      "She confirmed the meeting room by email."
+    ]
+  },
+  {
+    "id": "w179",
+    "word": "connect",
+    "chunk": "connect ideas smoothly",
+    "translationFr": "relier / connecter",
+    "phonetic": "/kəˈnekt/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Use linking words to connect your spoken ideas.",
+      "Connect the ground pin before powering the board.",
+      "Did your phone connect to the campus hotspot?"
+    ]
+  },
+  {
+    "id": "w180",
+    "word": "consider",
+    "chunk": "consider another option",
+    "translationFr": "envisager / considérer",
+    "phonetic": "/kənˈsɪdər/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Consider switching channels if noise keeps rising.",
+      "Have you considered practicing aloud while walking?",
+      "They consider daily consistency the #1 success factor."
+    ]
+  },
+  {
+    "id": "w181",
+    "word": "continue",
+    "chunk": "continue the streak",
+    "translationFr": "continuer",
+    "phonetic": "/kənˈtɪnjuː/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Continue speaking even when a word feels unfamiliar.",
+      "Tomorrow you will continue directly with Day 32.",
+      "The rain continued for three hours after noon."
+    ]
+  },
+  {
+    "id": "w182",
+    "word": "create",
+    "chunk": "create your own sentence",
+    "translationFr": "créer",
+    "phonetic": "/kriˈeɪt/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Create two personal sentences using today’s chunks.",
+      "The artist created a colourful mural beside the market.",
+      "We created a simple backup script in twenty lines."
+    ]
+  },
+  {
+    "id": "w183",
+    "word": "decide",
+    "chunk": "decide right away",
+    "translationFr": "décider",
+    "phonetic": "/dɪˈsaɪd/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "The system decides your daily drills so you focus.",
+      "We decided to postpone the outdoor deployment.",
+      "Have you decided which project to demo next month?"
+    ]
+  },
+  {
+    "id": "w184",
+    "word": "describe",
+    "chunk": "describe your routine",
+    "translationFr": "décrire",
+    "phonetic": "/dɪˈskraɪb/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Describe the person who helped you find the hotel.",
+      "Can you describe the error message on your screen?",
+      "The datasheet describes every pin and voltage limit."
+    ]
+  },
+  {
+    "id": "w185",
+    "word": "develop",
+    "chunk": "develop speaking reflexes",
+    "translationFr": "développer",
+    "phonetic": "/dɪˈveləp/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Timed drills develop fast oral reflexes.",
+      "Our lab is developing a solar weather station.",
+      "It takes steady repetition to develop fluency."
+    ]
+  },
+  {
+    "id": "w186",
+    "word": "discuss",
+    "chunk": "discuss the architecture",
+    "translationFr": "discuter de",
+    "phonetic": "/dɪˈskʌs/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Say \"discuss the plan\" — never \"discuss about the plan\"!",
+      "They discussed the new library hours at the meeting.",
+      "They discussed battery sizing for forty minutes."
+    ]
+  },
+  {
+    "id": "w187",
+    "word": "encourage",
+    "chunk": "encourage steady effort",
+    "translationFr": "encourager",
+    "phonetic": "/ɪnˈkɜːrɪdʒ/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Her friends encouraged her to apply for the scholarship.",
+      "Our team lead encourages short daily demos.",
+      "A visible streak encourages you not to quit."
+    ]
+  },
+  {
+    "id": "w188",
+    "word": "expect",
+    "chunk": "expect faster speech",
+    "translationFr": "s’attendre à",
+    "phonetic": "/ɪkˈspekt/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Expect native speakers to drop syllables in casual speech.",
+      "We expect the shipment to arrive before Friday.",
+      "Do not expect the shop to be open before nine."
+    ]
+  },
+  {
+    "id": "w189",
+    "word": "fail",
+    "chunk": "fail safely in practice",
+    "translationFr": "échouer / tomber en panne",
+    "phonetic": "/feɪl/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "If the first plan fails, we can try another route.",
+      "If the primary link fails, switch to the backup.",
+      "It is better to fail once than to repeat the same mistake."
+    ]
+  },
+  {
+    "id": "w190",
+    "word": "fix",
+    "chunk": "fix the mistake immediately",
+    "translationFr": "réparer / corriger",
+    "phonetic": "/fɪks/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Repeat the corrected sentence aloud to fix the habit.",
+      "He fixed the loose wire with five seconds of solder.",
+      "How did you fix the timeout on the server?"
+    ]
+  },
+  {
+    "id": "w191",
+    "word": "focus",
+    "chunk": "focus on spoken output",
+    "translationFr": "se concentrer",
+    "phonetic": "/ˈfoʊkəs/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Focus completely for twenty-five minutes without checking chats.",
+      "Today we focus on past irregular verbs.",
+      "Keep your eyes focused on the road ahead."
+    ]
+  },
+  {
+    "id": "w192",
+    "word": "forget",
+    "chunk": "forget old hesitation",
+    "translationFr": "oublier",
+    "phonetic": "/fərˈɡet/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Never forget to turn off the soldering iron.",
+      "I forgot my badge at home this morning.",
+      "Spaced repetition ensures you do not forget new chunks."
+    ]
+  },
+  {
+    "id": "w193",
+    "word": "guess",
+    "chunk": "guess from context",
+    "translationFr": "deviner / supposer",
+    "phonetic": "/ɡes/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Guess the meaning from context before translating.",
+      "Can you guess why the packet arrived late?",
+      "I guess we should restart the router once more."
+    ]
+  },
+  {
+    "id": "w194",
+    "word": "handle",
+    "chunk": "handle unexpected questions",
+    "translationFr": "gérer / manipuler",
+    "phonetic": "/ˈhændəl/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Three-turn dialogues train you to handle follow-up questions.",
+      "Handle sensitive chips carefully to avoid static.",
+      "She handled the technical interview with calm precision."
+    ]
+  },
+  {
+    "id": "w195",
+    "word": "hesitate",
+    "chunk": "respond without hesitating",
+    "translationFr": "hésiter",
+    "phonetic": "/ˈhezɪteɪt/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Do not hesitate to speak even with simple words.",
+      "If you hesitate over ten seconds, pick your best verb.",
+      "He hesitated briefly before answering the client."
+    ]
+  },
+  {
+    "id": "w196",
+    "word": "imagine",
+    "chunk": "imagine a real meeting",
+    "translationFr": "imaginer",
+    "phonetic": "/ɪˈmædʒɪn/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Imagine explaining your work to a London colleague.",
+      "Can you imagine speaking comfortably in ninety days?",
+      "Imagine if the sensor ran without batteries at all."
+    ]
+  },
+  {
+    "id": "w197",
+    "word": "include",
+    "chunk": "include two target words",
+    "translationFr": "inclure",
+    "phonetic": "/ɪnˈkluːd/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Include at least two target expressions in your answer.",
+      "Does the kit include spare jumper wires?",
+      "Every session includes listening, recall, and speaking."
+    ]
+  },
+  {
+    "id": "w198",
+    "word": "increase",
+    "chunk": "increase listening speed",
+    "translationFr": "augmenter",
+    "phonetic": "/ɪnˈkriːs/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "From Day 31, audio speed increases toward natural pace.",
+      "Adding an external antenna increases range dramatically.",
+      "Daily output increases your active vocabulary fast."
+    ]
+  },
+  {
+    "id": "w199",
+    "word": "interrupt",
+    "chunk": "interrupt politely",
+    "translationFr": "interrompre",
+    "phonetic": "/ˌɪntəˈrʌpt/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Excuse me, sorry to interrupt—could you repeat that?",
+      "Please do not interrupt while the doctor is speaking.",
+      "A voltage spike interrupted the firmware upload."
+    ]
+  },
+  {
+    "id": "w200",
+    "word": "join",
+    "chunk": "join the call early",
+    "translationFr": "rejoindre",
+    "phonetic": "/dʒɔɪn/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Join the daily voice drill as soon as you wake up.",
+      "Two new interns joined our telecoms group today.",
+      "Will you join us for coffee after class?"
+    ]
+  },
+  {
+    "id": "w201",
+    "word": "manage",
+    "chunk": "manage your time well",
+    "translationFr": "gérer / réussir à",
+    "phonetic": "/ˈmænɪdʒ/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "She managed to catch the last bus home.",
+      "How do you manage both classes and lab projects?",
+      "We finally managed to stabilize the radio link."
+    ]
+  },
+  {
+    "id": "w202",
+    "word": "notice",
+    "chunk": "notice real contractions",
+    "translationFr": "remarquer",
+    "phonetic": "/ˈnoʊtɪs/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Notice how natives say \"would’ve\" instead of \"would have\".",
+      "Did you notice the green LED blinking faster?",
+      "I noticed far fewer grammar mistakes this week."
+    ]
+  },
+  {
+    "id": "w203",
+    "word": "offer",
+    "chunk": "offer a clear example",
+    "translationFr": "offrir / proposer",
+    "phonetic": "/ˈɔːfər/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Offer a concrete example to support your opinion.",
+      "The campus lab offers free access to 3D printers.",
+      "They offered her a full-time role after the internship."
+    ]
+  },
+  {
+    "id": "w204",
+    "word": "persuade",
+    "chunk": "persuade the listener",
+    "translationFr": "persuader / convaincre",
+    "phonetic": "/pərˈsweɪd/",
+    "category": "verbs",
+    "level": "B2",
+    "examples": [
+      "How would you persuade your team to switch protocols?",
+      "Clear data helped persuade the manager to upgrade.",
+      "He persuaded his brother to join the local football team."
+    ]
+  },
+  {
+    "id": "w205",
+    "word": "prepare",
+    "chunk": "prepare for interviews",
+    "translationFr": "préparer",
+    "phonetic": "/prɪˈper/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Prepare short spoken answers about your projects.",
+      "Always prepare your workspace the night before.",
+      "We prepared three backup batteries for the field test."
+    ]
+  },
+  {
+    "id": "w206",
+    "word": "prevent",
+    "chunk": "prevent silly slips",
+    "translationFr": "empêcher / prévenir",
+    "phonetic": "/prɪˈvent/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Forcing active correction prevents repeating the same error.",
+      "Waterproof seals prevent rain from damaging circuits.",
+      "Good planning prevents last-minute panic."
+    ]
+  },
+  {
+    "id": "w207",
+    "word": "promise",
+    "chunk": "keep your promise",
+    "translationFr": "promettre",
+    "phonetic": "/ˈprɑːmɪs/",
+    "category": "verbs",
+    "level": "A2",
+    "examples": [
+      "Promise yourself one honest session every single day.",
+      "He promised to send the schematic before five.",
+      "I promise I will call you when I arrive."
+    ]
+  },
+  {
+    "id": "w208",
+    "word": "realize",
+    "chunk": "realize your progress",
+    "translationFr": "se rendre compte de",
+    "phonetic": "/ˈriːəlaɪz/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Soon you realize you understood an entire fast sentence.",
+      "I did not realize the switch was still turned off.",
+      "Remember: \"realize\" means se rendre compte, not réaliser un film!"
+    ]
+  },
+  {
+    "id": "w209",
+    "word": "recommend",
+    "chunk": "recommend a method",
+    "translationFr": "recommander",
+    "phonetic": "/ˌrekəˈmend/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "I recommend reading the model aloud twice.",
+      "Which book would you recommend for embedded C?",
+      "The doctor recommends a short walk after lunch."
+    ]
+  },
+  {
+    "id": "w210",
+    "word": "reduce",
+    "chunk": "reduce mental translation",
+    "translationFr": "réduire",
+    "phonetic": "/rɪˈduːs/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Timed speaking drills reduce hesitation.",
+      "Sleep mode reduces power consumption by eighty percent.",
+      "Can we reduce packet size without losing data?"
+    ]
+  },
+  {
+    "id": "w211",
+    "word": "remember",
+    "chunk": "remember key chunks",
+    "translationFr": "se souvenir / retenir",
+    "phonetic": "/rɪˈmembər/",
+    "category": "verbs",
+    "level": "A1",
+    "examples": [
+      "Remember to use \"did\" + base verb in past questions.",
+      "I remember my first nervous English phone call.",
+      "Do you remember where we stored the spare sensors?"
+    ]
+  },
+  {
+    "id": "w212",
+    "word": "repeat",
+    "chunk": "repeat aloud twice",
+    "translationFr": "répéter",
+    "phonetic": "/rɪˈpiːt/",
+    "category": "verbs",
+    "level": "A1",
+    "examples": [
+      "Repeat the natural recast aloud right away.",
+      "Could you repeat that number a bit more slowly?",
+      "Do not repeat mistakes—log them and move forward."
+    ]
+  },
+  {
+    "id": "w213",
+    "word": "require",
+    "chunk": "require strict focus",
+    "translationFr": "exiger / nécessiter",
+    "phonetic": "/rɪˈkwaɪər/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "Fluency requires active speaking, not passive reading.",
+      "Outdoor gateways require weatherproof enclosures.",
+      "This recipe requires two eggs and a little milk."
+    ]
+  },
+  {
+    "id": "w214",
+    "word": "succeed",
+    "chunk": "succeed through consistency",
+    "translationFr": "réussir",
+    "phonetic": "/səkˈsiːd/",
+    "category": "verbs",
+    "level": "B1",
+    "examples": [
+      "You succeed in English by speaking a little every day.",
+      "Our hardware prototype succeeded on the third test.",
+      "She worked steadily and succeeded at her B1 exam."
+    ]
+  },
+  {
+    "id": "w215",
+    "word": "available",
+    "chunk": "available right now",
+    "translationFr": "disponible",
+    "phonetic": "/əˈveɪləbəl/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Are you available for a quick five-minute sync?",
+      "Spare batteries are available in the top drawer.",
+      "Make sure the microphone is available before starting."
+    ]
+  },
+  {
+    "id": "w216",
+    "word": "aware",
+    "chunk": "aware of common traps",
+    "translationFr": "conscient de",
+    "phonetic": "/əˈwer/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Once you are aware of French traps, you avoid them.",
+      "Be aware of background noise during listening.",
+      "Is the team aware of tomorrow’s schedule change?"
+    ]
+  },
+  {
+    "id": "w217",
+    "word": "busy",
+    "chunk": "busy morning schedule",
+    "translationFr": "occupé / chargé",
+    "phonetic": "/ˈbɪzi/",
+    "category": "adjectives",
+    "level": "A1",
+    "examples": [
+      "Even on a busy day, protect your five-minute floor.",
+      "The city streets get busy around eight o’clock.",
+      "Sorry, I was busy fixing the network switch."
+    ]
+  },
+  {
+    "id": "w218",
+    "word": "clear",
+    "chunk": "clear spoken message",
+    "translationFr": "clair / limpide",
+    "phonetic": "/klɪr/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Keep your English sentences short and clear.",
+      "Today the sky is bright and clear above the hills.",
+      "Leave a clear note explaining why you paused."
+    ]
+  },
+  {
+    "id": "w219",
+    "word": "comfortable",
+    "chunk": "comfortable speaking aloud",
+    "translationFr": "à l’aise / confortable",
+    "phonetic": "/ˈkʌmftərbəl/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "After a few visits, she felt comfortable in the new neighbourhood.",
+      "Choose a comfortable chair for your study block.",
+      "Are you comfortable leading tomorrow’s stand-up?"
+    ]
+  },
+  {
+    "id": "w220",
+    "word": "common",
+    "chunk": "common French trap",
+    "translationFr": "courant / commun",
+    "phonetic": "/ˈkɑːmən/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Confusing \"since\" and \"for\" is a very common error.",
+      "Sharing a common goal keeps both teams aligned.",
+      "Rain is common along the coast in autumn."
+    ]
+  },
+  {
+    "id": "w221",
+    "word": "confident",
+    "chunk": "confident in meetings",
+    "translationFr": "confiant / sûr de soi",
+    "phonetic": "/ˈkɑːnfɪdənt/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "You sound much more confident when speaking in chunks.",
+      "She felt confident before her English presentation.",
+      "Consistent speaking builds genuine, calm confidence."
+    ]
+  },
+  {
+    "id": "w222",
+    "word": "consistent",
+    "chunk": "consistent every morning",
+    "translationFr": "constant / régulier",
+    "phonetic": "/kənˈsɪstənt/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Being consistent beats studying four hours once a week.",
+      "Keep a consistent format across every lab report.",
+      "His spoken scores stayed consistent all month."
+    ]
+  },
+  {
+    "id": "w223",
+    "word": "convenient",
+    "chunk": "convenient time slot",
+    "translationFr": "pratique / commode",
+    "phonetic": "/kənˈviːniənt/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Morning is the most convenient time before distractions start.",
+      "Living near the train station is super convenient.",
+      "The hotel is conveniently located near the airport."
+    ]
+  },
+  {
+    "id": "w224",
+    "word": "crowded",
+    "chunk": "crowded morning train",
+    "translationFr": "bondé / plein de monde",
+    "phonetic": "/ˈkraʊdɪd/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "The subway was too crowded to take a voice call.",
+      "We avoided the crowded market square at noon.",
+      "2.4 GHz Wi-Fi bands get crowded inside apartments."
+    ]
+  },
+  {
+    "id": "w225",
+    "word": "curious",
+    "chunk": "curious about how it works",
+    "translationFr": "curieux",
+    "phonetic": "/ˈkjʊriəs/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Stay curious whenever you hear a new contraction.",
+      "Kids are naturally curious about robots and lights.",
+      "I was curious to find out why the shop had closed."
+    ]
+  },
+  {
+    "id": "w226",
+    "word": "difficult",
+    "chunk": "difficult under pressure",
+    "translationFr": "difficile",
+    "phonetic": "/ˈdɪfɪkəlt/",
+    "category": "adjectives",
+    "level": "A1",
+    "examples": [
+      "Fast listening feels difficult at first, then suddenly clicks.",
+      "Do not skip the difficult cards—they grow your level.",
+      "Asking polite questions is easy once you know the order."
+    ]
+  },
+  {
+    "id": "w227",
+    "word": "eager",
+    "chunk": "eager to improve",
+    "translationFr": "impatient / enthousiaste",
+    "phonetic": "/ˈiːɡər/",
+    "category": "adjectives",
+    "level": "B2",
+    "examples": [
+      "He is eager to speak English comfortably at work.",
+      "The interns were eager to test the new drone.",
+      "Stay eager to hear feedback without fear."
+    ]
+  },
+  {
+    "id": "w228",
+    "word": "effective",
+    "chunk": "effective daily habit",
+    "translationFr": "efficace",
+    "phonetic": "/ɪˈfektɪv/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Immediate oral repetition is more effective than silent reading.",
+      "We found a simple, effective fix for the noise.",
+      "Twenty-five focused minutes are remarkably effective."
+    ]
+  },
+  {
+    "id": "w229",
+    "word": "essential",
+    "chunk": "essential spoken chunks",
+    "translationFr": "essentiel / indispensable",
+    "phonetic": "/ɪˈsenʃəl/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "A passport is essential for international travel.",
+      "Waterproof seals are essential for outdoor sensors.",
+      "Good sleep is essential for consolidating memory."
+    ]
+  },
+  {
+    "id": "w230",
+    "word": "exact",
+    "chunk": "exact word order",
+    "translationFr": "exact / précis",
+    "phonetic": "/ɪɡˈzækt/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Type the exact answer to lock in the spelling.",
+      "Do you know the exact distance to the tower?",
+      "Give an exact summary in under twenty words."
+    ]
+  },
+  {
+    "id": "w231",
+    "word": "fluent",
+    "chunk": "fluent and natural",
+    "translationFr": "courant / fluide (en langue)",
+    "phonetic": "/ˈfluːənt/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Becoming fluent means responding without freezing.",
+      "She became fluent after six months of daily speaking.",
+      "Clear beats fancy when aiming for fluent English."
+    ]
+  },
+  {
+    "id": "w232",
+    "word": "likely",
+    "chunk": "likely to succeed",
+    "translationFr": "probable / susceptible de",
+    "phonetic": "/ˈlaɪkli/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Morning learners are much more likely to finish daily.",
+      "If latency spikes, interference is likely to blame.",
+      "What is most likely to happen if you skip reviews?"
+    ]
+  },
+  {
+    "id": "w233",
+    "word": "nervous",
+    "chunk": "nervous before speaking",
+    "translationFr": "nerveux / tendu",
+    "phonetic": "/ˈnɜːrvəs/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Everyone feels nervous before an important interview.",
+      "Take one deep breath when you feel nervous in a test.",
+      "She stopped feeling nervous after she got to know her new neighbours."
+    ]
+  },
+  {
+    "id": "w234",
+    "word": "polite",
+    "chunk": "polite indirect question",
+    "translationFr": "poli / courtois",
+    "phonetic": "/pəˈlaɪt/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "\"Could you tell me...\" sounds much more polite.",
+      "It is polite to say hello when you enter the room.",
+      "Be polite yet direct when requesting project updates."
+    ]
+  },
+  {
+    "id": "w235",
+    "word": "practical",
+    "chunk": "practical spoken English",
+    "translationFr": "pratique / concret",
+    "phonetic": "/ˈpræktɪkəl/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Every drill uses practical sentences you can say today.",
+      "Bring a practical mindset to troubleshooting.",
+      "Is it practical to run fiber across the yard?"
+    ]
+  },
+  {
+    "id": "w236",
+    "word": "previous",
+    "chunk": "previous day review",
+    "translationFr": "précédent",
+    "phonetic": "/ˈpriːviəs/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "The previous day's newspaper was still on the table.",
+      "Check the previous log before flashing firmware.",
+      "In our previous conversation, we practiced conditionals."
+    ]
+  },
+  {
+    "id": "w237",
+    "word": "ready",
+    "chunk": "ready to respond fast",
+    "translationFr": "prêt",
+    "phonetic": "/ˈredi/",
+    "category": "adjectives",
+    "level": "A1",
+    "examples": [
+      "Keep your voice ready for the 12-second drill!",
+      "Dinner will be ready in fifteen minutes.",
+      "Are the outdoor sensors ready for rain?"
+    ]
+  },
+  {
+    "id": "w238",
+    "word": "relevant",
+    "chunk": "relevant to your work",
+    "translationFr": "pertinent / adapté",
+    "phonetic": "/ˈreləvənt/",
+    "category": "adjectives",
+    "level": "B2",
+    "examples": [
+      "Ask follow-up questions relevant to the speaker’s point.",
+      "Only add details relevant to the bug report.",
+      "Focus on vocabulary relevant to real conversations."
+    ]
+  },
+  {
+    "id": "w239",
+    "word": "responsible",
+    "chunk": "responsible for delivery",
+    "translationFr": "responsable de",
+    "phonetic": "/rɪˈspɑːnsəbəl/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Each passenger is responsible for keeping their ticket.",
+      "Who is responsible for testing the power rail?",
+      "Be responsible about keeping your evening check honest."
+    ]
+  },
+  {
+    "id": "w240",
+    "word": "similar",
+    "chunk": "similar sound patterns",
+    "translationFr": "similaire / semblable",
+    "phonetic": "/ˈsɪmələr/",
+    "category": "adjectives",
+    "level": "A2",
+    "examples": [
+      "Spot similar prefixes to guess unfamiliar English words.",
+      "Our two prototypes have very similar battery life.",
+      "French and English share many similar technical terms."
+    ]
+  },
+  {
+    "id": "w241",
+    "word": "smooth",
+    "chunk": "smooth transition",
+    "translationFr": "fluide / régulier / lisse",
+    "phonetic": "/smuːð/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "Linking words create a smooth flow between ideas.",
+      "After two weeks, your morning launches feel smooth.",
+      "Check that the motor runs smooth and quiet."
+    ]
+  },
+  {
+    "id": "w242",
+    "word": "strict",
+    "chunk": "strict morning contract",
+    "translationFr": "strict / rigoureux",
+    "phonetic": "/strɪkt/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "A strict teacher can still be fair and patient.",
+      "Follow strict safety steps around high voltage.",
+      "Strict consistency creates freedom later in the day."
+    ]
+  },
+  {
+    "id": "w243",
+    "word": "sudden",
+    "chunk": "sudden signal drop",
+    "translationFr": "soudain / brusque",
+    "phonetic": "/ˈsʌdən/",
+    "category": "adjectives",
+    "level": "B1",
+    "examples": [
+      "A sudden rainstorm cut off the outdoor test.",
+      "Notice any sudden jump in packet latency.",
+      "Do not make sudden changes without a backup."
+    ]
+  },
+  {
+    "id": "w244",
+    "word": "useful",
+    "chunk": "useful everyday phrase",
+    "translationFr": "utile",
+    "phonetic": "/ˈjuːsfəl/",
+    "category": "adjectives",
+    "level": "A1",
+    "examples": [
+      "Phrasal verbs are super useful in real conversation.",
+      "This pocket multimeter is very useful in the field.",
+      "Thank you for that useful pronunciation tip!"
+    ]
+  },
+  {
+    "id": "w245",
+    "word": "appointment",
+    "chunk": "schedule an appointment",
+    "translationFr": "rendez-vous",
+    "phonetic": "/əˈpɔɪntmənt/",
+    "category": "daily-life",
+    "level": "B1",
+    "examples": [
+      "I have a dentist appointment at four this afternoon.",
+      "She treated the dentist appointment like an important commitment.",
+      "Did you confirm the appointment by email?"
+    ]
+  },
+  {
+    "id": "w246",
+    "word": "budget",
+    "chunk": "manage the time budget",
+    "translationFr": "budget",
+    "phonetic": "/ˈbʌdʒɪt/",
+    "category": "work",
+    "level": "B1",
+    "examples": [
+      "Keep pauses strictly inside your ten-minute budget.",
+      "The team stayed under budget on the prototype.",
+      "We have a tight budget for new lab antennas."
+    ]
+  },
+  {
+    "id": "w247",
+    "word": "colleague",
+    "chunk": "help a colleague",
+    "translationFr": "collègue",
+    "phonetic": "/ˈkɑːliːɡ/",
+    "category": "work",
+    "level": "B1",
+    "examples": [
+      "My colleague showed me a faster way to debug.",
+      "Practicing with a colleague boosts confidence.",
+      "Send a polite message to your colleague in London."
+    ]
+  },
+  {
+    "id": "w248",
+    "word": "commute",
+    "chunk": "morning commute",
+    "translationFr": "trajet domicile-travail",
+    "phonetic": "/kəˈmjuːt/",
+    "category": "city",
+    "level": "B1",
+    "examples": [
+      "Listen to English audio during your morning commute.",
+      "How long is your daily commute to campus?",
+      "Working closer to town cut his commute in half."
+    ]
+  },
+  {
+    "id": "w249",
+    "word": "deadline",
+    "chunk": "meet the Friday deadline",
+    "translationFr": "date limite / échéance",
+    "phonetic": "/ˈdedlaɪn/",
+    "category": "work",
+    "level": "B1",
+    "examples": [
+      "We worked hard to meet the Friday deadline.",
+      "Do not panic when a tight deadline approaches.",
+      "Can we move the delivery deadline by two days?"
+    ]
+  },
+  {
+    "id": "w250",
+    "word": "decision",
+    "chunk": "avoid decision fatigue",
+    "translationFr": "décision",
+    "phonetic": "/dɪˈsɪʒən/",
+    "category": "daily-life",
+    "level": "A2",
+    "examples": [
+      "Having zero decisions to make keeps you consistent.",
+      "Taking the earlier train was a smart decision.",
+      "Let us make a quick decision before noon."
+    ]
+  },
+  {
+    "id": "w251",
+    "word": "delay",
+    "chunk": "explain a short delay",
+    "translationFr": "retard / délai",
+    "phonetic": "/dɪˈleɪ/",
+    "category": "daily-life",
+    "level": "B1",
+    "examples": [
+      "Heavy fog caused a twenty-minute flight delay.",
+      "A brief delay between blocks breaks momentum.",
+      "Report any shipping delay to the project manager."
+    ]
+  },
+  {
+    "id": "w252",
+    "word": "department",
+    "chunk": "engineering department",
+    "translationFr": "département / service",
+    "phonetic": "/dɪˈpɑːrtmənt/",
+    "category": "work",
+    "level": "B1",
+    "examples": [
+      "The telecoms department hosted an open lab day.",
+      "Call the support department if the router fails.",
+      "Which department handles new hardware orders?"
+    ]
+  },
+  {
+    "id": "w253",
+    "word": "effort",
+    "chunk": "consistent daily effort",
+    "translationFr": "effort",
+    "phonetic": "/ˈefərt/",
+    "category": "daily-life",
+    "level": "A2",
+    "examples": [
+      "Real effort for twenty minutes beats three hours of distraction.",
+      "Thanks for the extra effort on the demo slides.",
+      "Learning to drive takes effort at first."
+    ]
+  },
+  {
+    "id": "w254",
+    "word": "environment",
+    "chunk": "calm study environment",
+    "translationFr": "environnement",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "category": "daily-life",
+    "level": "B1",
+    "examples": [
+      "Set up a quiet environment with no phone alerts.",
+      "Sensors track humidity in harsh outdoor environments.",
+      "A supportive environment helps beginners speak freely."
+    ]
+  },
+  {
+    "id": "w255",
+    "word": "equipment",
+    "chunk": "test the lab equipment",
+    "translationFr": "équipement / matériel",
+    "phonetic": "/ɪˈkwɪpmənt/",
+    "category": "work",
+    "level": "B1",
+    "examples": [
+      "Notice \"equipment\" is uncountable: never say \"equipments\"!",
+      "Pack all measurement equipment before leaving.",
+      "Modern equipment makes testing twice as fast."
+    ]
+  },
+  {
+    "id": "w256",
+    "word": "feedback",
+    "chunk": "get instant feedback",
+    "translationFr": "retour / avis",
+    "phonetic": "/ˈfiːdbæk/",
+    "category": "work",
+    "level": "B1",
+    "examples": [
+      "The manager gave us useful feedback after the presentation.",
+      "Ask your team for honest feedback on your pitch.",
+      "Notice \"feedback\" is uncountable in English!"
+    ]
+  },
+  {
+    "id": "w257",
+    "word": "goal",
+    "chunk": "clear 90-day goal",
+    "translationFr": "objectif / but",
+    "phonetic": "/ɡoʊl/",
+    "category": "daily-life",
+    "level": "A2",
+    "examples": [
+      "Her goal is to save enough money for a small car.",
+      "The team's main goal is to reduce delivery costs.",
+      "He reached his goal of running five kilometres."
+    ]
+  },
+  {
+    "id": "w258",
+    "word": "habit",
+    "chunk": "build a morning habit",
+    "translationFr": "habitude",
+    "phonetic": "/ˈhæbɪt/",
+    "category": "daily-life",
+    "level": "A2",
+    "examples": [
+      "A short walk after lunch became part of his daily routine.",
+      "She made a habit of calling her parents on Sundays.",
+      "It took a few weeks before the new routine felt natural."
+    ]
+  },
+  {
+    "id": "w259",
+    "word": "interview",
+    "chunk": "pass an English interview",
+    "translationFr": "entretien",
+    "phonetic": "/ˈɪntərvjuː/",
+    "category": "work",
+    "level": "B1",
+    "examples": [
+      "Practice three-turn answers before a job interview.",
+      "Her calm answers impressed the interview panel.",
+      "I have a technical interview scheduled next Tuesday."
+    ]
+  },
+  {
+    "id": "w260",
+    "word": "manager",
+    "chunk": "update your manager",
+    "translationFr": "responsable / manager",
+    "phonetic": "/ˈmænɪdʒər/",
+    "category": "work",
+    "level": "B1",
+    "examples": [
+      "Explain the project delay clearly to your manager.",
+      "A good manager listens before changing the plan.",
+      "She became project manager at twenty-eight."
+    ]
+  },
+  {
+    "id": "w261",
+    "word": "meeting",
+    "chunk": "speak up in a meeting",
+    "translationFr": "réunion",
+    "phonetic": "/ˈmiːtɪŋ/",
+    "category": "work",
+    "level": "A2",
+    "examples": [
+      "Use indirect questions to sound polished in a meeting.",
+      "Our Monday stand-up meeting lasts fifteen minutes.",
+      "I took notes during the client meeting yesterday."
+    ]
+  },
+  {
+    "id": "w262",
+    "word": "mistake",
+    "chunk": "turn every mistake into a card",
+    "translationFr": "erreur / faute",
+    "phonetic": "/mɪˈsteɪk/",
+    "category": "daily-life",
+    "level": "A2",
+    "examples": [
+      "Never fear making a mistake while practicing aloud.",
+      "Spot your own mistake and fix it right away.",
+      "Everyone makes a mistake when learning something new."
+    ]
+  },
+  {
+    "id": "w263",
+    "word": "office",
+    "chunk": "at the city office",
+    "translationFr": "bureau",
+    "phonetic": "/ˈɑːfɪs/",
+    "category": "work",
+    "level": "A1",
+    "examples": [
+      "I arrive at the office before nine every morning.",
+      "The campus admin office closes at five.",
+      "Keep a spare charger inside your office drawer."
+    ]
+  },
+  {
+    "id": "w264",
+    "word": "opportunity",
+    "chunk": "grab every speaking opportunity",
+    "translationFr": "opportunité / occasion",
+    "phonetic": "/ˌɑːpərˈtuːnəti/",
+    "category": "work",
+    "level": "B1",
+    "examples": [
+      "Treat every dialogue turn as an opportunity to improve.",
+      "An international internship is a great opportunity.",
+      "Never miss an opportunity to use a new chunk."
+    ]
+  },
+  {
+    "id": "w265",
+    "word": "priority",
+    "chunk": "top morning priority",
+    "translationFr": "priorité",
+    "phonetic": "/praɪˈɔːrəti/",
+    "category": "daily-life",
+    "level": "B1",
+    "examples": [
+      "Make your morning English block priority number one.",
+      "Safety is always the top priority in the lab.",
+      "Decide your top priority before opening emails."
+    ]
+  },
+  {
+    "id": "w266",
+    "word": "progress",
+    "chunk": "track steady progress",
+    "translationFr": "progrès (indénombrable)",
+    "phonetic": "/ˈprɑːɡres/",
+    "category": "daily-life",
+    "level": "B1",
+    "examples": [
+      "Remember: \"progress\" never takes an -s in English!",
+      "Her progress in French became clear during the trip.",
+      "Small daily improvements add up to huge progress."
+    ]
+  },
+  {
+    "id": "w267",
+    "word": "project",
+    "chunk": "present a technical project",
+    "translationFr": "projet",
+    "phonetic": "/ˈprɑːdʒekt/",
+    "category": "work",
+    "level": "A2",
+    "examples": [
+      "Describe your latest project in three short turns.",
+      "Our smart-garden project won the campus prize.",
+      "Break big projects into small testable milestones."
+    ]
+  },
+  {
+    "id": "w268",
+    "word": "result",
+    "chunk": "see measurable results",
+    "translationFr": "résultat",
+    "phonetic": "/rɪˈzʌlt/",
+    "category": "daily-life",
+    "level": "A2",
+    "examples": [
+      "After 30 days, you hear clear results in your speed.",
+      "The test results arrived by email yesterday.",
+      "Verify every measurement result twice."
+    ]
+  },
+  {
+    "id": "w269",
+    "word": "schedule",
+    "chunk": "stick to the schedule",
+    "translationFr": "emploi du temps / programme",
+    "phonetic": "/ˈskedʒuːl/",
+    "category": "daily-life",
+    "level": "B1",
+    "examples": [
+      "The train schedule changes during public holidays.",
+      "The train runs on a tight morning schedule.",
+      "Can we move Tuesday’s review on the schedule?"
+    ]
+  },
+  {
+    "id": "w270",
+    "word": "skill",
+    "chunk": "upgrade speaking skills",
+    "translationFr": "compétence",
+    "phonetic": "/skɪl/",
+    "category": "work",
+    "level": "A2",
+    "examples": [
+      "Listening at natural speed sharpens comprehension skills.",
+      "Which skill improved most on your milestone test?",
+      "Speaking is a physical skill—it improves with reps!"
+    ]
+  },
+  {
+    "id": "w271",
+    "word": "firmware",
+    "chunk": "flash the new firmware",
+    "translationFr": "micrologiciel / firmware",
+    "phonetic": "/ˈfɜːrmwer/",
+    "category": "telecoms",
+    "level": "B1",
+    "examples": [
+      "Upload the updated firmware before testing range.",
+      "A small firmware bug caused random restarts.",
+      "Version 2 firmware cuts power usage in half."
+    ]
+  },
+  {
+    "id": "w272",
+    "word": "protocol",
+    "chunk": "choose a lightweight protocol",
+    "translationFr": "protocole",
+    "phonetic": "/ˈproʊtəkɑːl/",
+    "category": "telecoms",
+    "level": "B1",
+    "examples": [
+      "MQTT is a lightweight protocol for IoT devices.",
+      "Explain how the handshake protocol prevents packet loss.",
+      "Follow safety protocol before touching power rails."
+    ]
+  },
+  {
+    "id": "w273",
+    "word": "calibrate",
+    "chunk": "calibrate the probe",
+    "translationFr": "calibrer / étalonner",
+    "phonetic": "/ˈkælɪbreɪt/",
+    "category": "electronics",
+    "level": "B1",
+    "examples": [
+      "Calibrate the humidity sensor against a reference meter.",
+      "Uncalibrated readings can mislead your whole test.",
+      "We calibrated three boards before deploying them."
+    ]
+  },
+  {
+    "id": "w274",
+    "word": "threshold",
+    "chunk": "alert threshold",
+    "translationFr": "seuil",
+    "phonetic": "/ˈθreʃhoʊld/",
+    "category": "telecoms",
+    "level": "B2",
+    "examples": [
+      "If temperature crosses the threshold, send an alert.",
+      "Lower the error threshold to catch issues early.",
+      "The signal stayed safely above the noise threshold."
+    ]
+  },
+  {
+    "id": "w275",
+    "word": "interference",
+    "chunk": "block RF interference",
+    "translationFr": "interférence",
+    "phonetic": "/ˌɪntərˈfɪrəns/",
+    "category": "telecoms",
+    "level": "B1",
+    "examples": [
+      "Metal walls and motors create radio interference.",
+      "Switch to 868 MHz to avoid Wi-Fi interference.",
+      "Shielded twisted pairs reduce electrical interference."
+    ]
+  },
+  {
+    "id": "w276",
+    "word": "encryption",
+    "chunk": "enable end-to-end encryption",
+    "translationFr": "chiffrement",
+    "phonetic": "/ɪnˈkrɪpʃən/",
+    "category": "telecoms",
+    "level": "B2",
+    "examples": [
+      "Always enable encryption on public sensor networks.",
+      "Lightweight encryption protects battery life on small chips.",
+      "Check whether TLS encryption slows down startup."
+    ]
+  },
+  {
+    "id": "w277",
+    "word": "throughput",
+    "chunk": "measure data throughput",
+    "translationFr": "débit réel",
+    "phonetic": "/ˈθruːpʊt/",
+    "category": "telecoms",
+    "level": "B2",
+    "examples": [
+      "Wired links deliver higher throughput than wireless.",
+      "Test real throughput across three concrete walls.",
+      "Interference dropped our average throughput by half."
+    ]
+  },
+  {
+    "id": "w278",
+    "word": "deploy",
+    "chunk": "deploy nodes outdoors",
+    "translationFr": "déployer",
+    "phonetic": "/dɪˈplɔɪ/",
+    "category": "telecoms",
+    "level": "B1",
+    "examples": [
+      "We will deploy six weather nodes across campus.",
+      "Test locally on your desk before deploying in the field.",
+      "How long did it take to deploy the gateway?"
+    ]
+  },
+  {
+    "id": "w279",
+    "word": "backup",
+    "chunk": "keep a local backup",
+    "translationFr": "sauvegarde / secours",
+    "phonetic": "/ˈbækʌp/",
+    "category": "telecoms",
+    "level": "A2",
+    "examples": [
+      "Store a local backup in memory if Wi-Fi drops.",
+      "Always bring a backup battery to live demos.",
+      "Your backup plan saved the presentation yesterday."
+    ]
+  },
+  {
+    "id": "w280",
+    "word": "troubleshoot",
+    "chunk": "troubleshoot the link",
+    "translationFr": "dépanner / diagnostiquer",
+    "phonetic": "/ˈtrʌbəlʃuːt/",
+    "category": "electronics",
+    "level": "B1",
+    "examples": [
+      "Learn to troubleshoot power issues step by step.",
+      "Check ground connections first when troubleshooting noise.",
+      "Let us troubleshoot why pin 3 stays low."
+    ]
+  },
+  {
+    "id": "w281",
+    "word": "payload",
+    "chunk": "keep the payload compact",
+    "translationFr": "charge utile / données utiles",
+    "phonetic": "/ˈpeɪloʊd/",
+    "category": "telecoms",
+    "level": "B2",
+    "examples": [
+      "Send a compact twelve-byte payload over LoRa.",
+      "Dropping extra spaces shrinks the JSON payload.",
+      "Parse the incoming payload on the server side."
+    ]
+  },
+  {
+    "id": "w282",
+    "word": "module",
+    "chunk": "wire the radio module",
+    "translationFr": "module",
+    "phonetic": "/ˈmɑːdʒuːl/",
+    "category": "electronics",
+    "level": "A2",
+    "examples": [
+      "Solder header pins onto the wireless module.",
+      "Each software module handles one clear responsibility.",
+      "Replace the damaged relay module before power-on."
+    ]
+  },
+  {
+    "id": "w283",
+    "word": "oscilloscope",
+    "chunk": "check on the oscilloscope",
+    "translationFr": "oscilloscope",
+    "phonetic": "/əˈsɪləskoʊp/",
+    "category": "electronics",
+    "level": "B1",
+    "examples": [
+      "Look at the clock wave on the oscilloscope.",
+      "An oscilloscope reveals noise a multimeter misses.",
+      "Set the oscilloscope trigger to a rising edge."
+    ]
+  },
+  {
+    "id": "w284",
+    "word": "schematic",
+    "chunk": "read the circuit schematic",
+    "translationFr": "schéma électrique",
+    "phonetic": "/skɪˈmætɪk/",
+    "category": "electronics",
+    "level": "B1",
+    "examples": [
+      "Double-check the schematic before ordering PCBs.",
+      "Label every net clearly on your schematic.",
+      "He spotted the swapped pins directly on the schematic."
+    ]
+  },
+  {
+    "id": "w285",
+    "word": "regulator",
+    "chunk": "five-volt voltage regulator",
+    "translationFr": "régulateur de tension",
+    "phonetic": "/ˈreɡjəleɪtər/",
+    "category": "electronics",
+    "level": "B1",
+    "examples": [
+      "Add a small capacitor near the voltage regulator.",
+      "The linear regulator gets warm under heavy load.",
+      "Choose a switching regulator for better battery life."
+    ]
+  },
+  {
+    "id": "w286",
+    "word": "capacitor",
+    "chunk": "filter capacitor",
+    "translationFr": "condensateur",
+    "phonetic": "/kəˈpæsɪtər/",
+    "category": "electronics",
+    "level": "B1",
+    "examples": [
+      "Place a decoupling capacitor close to VCC.",
+      "Check the capacitor polarity before soldering it in.",
+      "A burnt capacitor caused that sharp smell."
+    ]
+  },
+  {
+    "id": "w287",
+    "word": "microcontroller",
+    "chunk": "program the microcontroller",
+    "translationFr": "microcontrôleur",
+    "phonetic": "/ˌmaɪkroʊkənˈtroʊlər/",
+    "category": "electronics",
+    "level": "B1",
+    "examples": [
+      "Put the microcontroller into deep sleep between readings.",
+      "This 32-bit microcontroller runs at very low power.",
+      "Flash the test sketch onto the microcontroller."
+    ]
+  },
+  {
+    "id": "w288",
+    "word": "grounding",
+    "chunk": "verify common grounding",
+    "translationFr": "mise à la terre / masse",
+    "phonetic": "/ˈɡraʊndɪŋ/",
+    "category": "electronics",
+    "level": "B2",
+    "examples": [
+      "Poor grounding creates random sensor drift.",
+      "Connect both boards to a common grounding wire.",
+      "Check grounding first before blaming the radio chip."
+    ]
+  },
+  {
+    "id": "w289",
+    "word": "wireless",
+    "chunk": "wireless sensor link",
+    "translationFr": "sans fil",
+    "phonetic": "/ˈwaɪərləs/",
+    "category": "telecoms",
+    "level": "A2",
+    "examples": [
+      "Wireless nodes need careful antenna placement.",
+      "Compare wired Ethernet against wireless mesh links.",
+      "Our wireless doorbell runs on one coin cell."
+    ]
+  },
+  {
+    "id": "w290",
+    "word": "relay",
+    "chunk": "trigger the power relay",
+    "translationFr": "relais électrique",
+    "phonetic": "/ˈriːleɪ/",
+    "category": "electronics",
+    "level": "B1",
+    "examples": [
+      "The microcontroller switches a relay to control the pump.",
+      "Listen for the soft click when the relay closes.",
+      "Add a protection diode across the relay coil."
+    ]
+  },
+  {
+    "id": "w291",
+    "word": "among",
+    "chunk": "among team members",
+    "translationFr": "parmi (plus de deux)",
+    "phonetic": "/əˈmʌŋ/",
+    "category": "prepositions",
+    "level": "B1",
+    "examples": [
+      "Share notes among all members of your group.",
+      "Among all 30 days, consistency made the biggest difference.",
+      "The sensor sat hidden among tall garden leaves."
+    ]
+  },
+  {
+    "id": "w292",
+    "word": "throughout",
+    "chunk": "throughout the entire 90 days",
+    "translationFr": "tout au long de / partout dans",
+    "phonetic": "/θruːˈaʊt/",
+    "category": "prepositions",
+    "level": "B2",
+    "examples": [
+      "Stay steady throughout all ninety days of training.",
+      "Rain fell throughout the afternoon across the valley.",
+      "Packets stayed encrypted throughout the journey."
+    ]
+  },
+  {
+    "id": "w293",
+    "word": "beyond",
+    "chunk": "go beyond basic phrases",
+    "translationFr": "au-delà de",
+    "phonetic": "/bɪˈjɒnd/",
+    "category": "prepositions",
+    "level": "B1",
+    "examples": [
+      "Move beyond memorizing lists—start real dialogues.",
+      "The signal failed beyond two kilometers.",
+      "That result went beyond everyone’s expectations."
+    ]
+  },
+  {
+    "id": "w294",
+    "word": "beneath",
+    "chunk": "beneath the wooden bench",
+    "translationFr": "sous / en dessous de",
+    "phonetic": "/bɪˈniːθ/",
+    "category": "prepositions",
+    "level": "B2",
+    "examples": [
+      "Route the power cable cleanly beneath the desk.",
+      "We found loose screws beneath the workbench.",
+      "Check the shield beneath the main metal cover."
+    ]
+  },
+  {
+    "id": "w295",
+    "word": "beside",
+    "chunk": "beside the main screen",
+    "translationFr": "à côté de",
+    "phonetic": "/bɪˈsaɪd/",
+    "category": "prepositions",
+    "level": "A2",
+    "examples": [
+      "Keep a glass of water beside your keyboard.",
+      "Sit beside someone who speaks clearly in meetings.",
+      "The printer sits right beside the window."
+    ]
+  },
+  {
+    "id": "w296",
+    "word": "above",
+    "chunk": "above the baseline score",
+    "translationFr": "au-dessus de",
+    "phonetic": "/əˈbʌv/",
+    "category": "prepositions",
+    "level": "A2",
+    "examples": [
+      "Mount the antenna well above metal roofs.",
+      "Your speaking score jumped above eighty percent!",
+      "Keep temperature above zero inside the greenhouse."
+    ]
+  },
+  {
+    "id": "w297",
+    "word": "below",
+    "chunk": "below the threshold",
+    "translationFr": "en dessous de",
+    "phonetic": "/bɪˈloʊ/",
+    "category": "prepositions",
+    "level": "A2",
+    "examples": [
+      "Battery voltage dropped below three volts.",
+      "Temperatures stayed below freezing overnight.",
+      "Read the example sentence below the card."
+    ]
+  },
+  {
+    "id": "w298",
+    "word": "behind",
+    "chunk": "behind the concrete wall",
+    "translationFr": "derrière",
+    "phonetic": "/bɪˈhaɪnd/",
+    "category": "prepositions",
+    "level": "A1",
+    "examples": [
+      "Do not hide antennas behind thick metal doors.",
+      "Do not fall behind on your daily SRS reviews.",
+      "The bus stop is right behind the library."
+    ]
+  },
+  {
+    "id": "w299",
+    "word": "during",
+    "chunk": "during the spoken sprint",
+    "translationFr": "pendant / durant",
+    "phonetic": "/ˈdʊrɪŋ/",
+    "category": "prepositions",
+    "level": "A2",
+    "examples": [
+      "We talked quietly during the film.",
+      "Remember: use \"during\" + noun, never \"for\" + noun!",
+      "Many ideas click during your morning walk."
+    ]
+  },
+  {
+    "id": "w300",
+    "word": "until",
+    "chunk": "wait until the light turns green",
+    "translationFr": "jusqu'à",
+    "phonetic": "/ənˈtɪl/",
+    "category": "prepositions",
+    "level": "A1",
+    "examples": [
+      "Keep practicing aloud until the phrase feels smooth.",
+      "Wait here until the light turns green.",
+      "The library stays open until nine tonight."
+    ]
+  },
+  {
+    "id": "w301",
+    "word": "without",
+    "chunk": "speak without translating",
+    "translationFr": "sans",
+    "phonetic": "/wɪˈðaʊt/",
+    "category": "prepositions",
+    "level": "A2",
+    "examples": [
+      "Answer quick questions without translating word by word.",
+      "We ran three weeks without a single missed day.",
+      "Never flash firmware without saving a backup."
+    ]
+  },
+  {
+    "id": "w302",
+    "word": "against",
+    "chunk": "lean against the wall",
+    "translationFr": "contre",
+    "phonetic": "/əˈɡenst/",
+    "category": "prepositions",
+    "level": "A2",
+    "examples": [
+      "Test your speed against the 12-second timer.",
+      "Do not lean wet umbrellas against the server rack.",
+      "The small café sits against the old stone wall."
+    ]
+  },
+  {
+    "id": "w303",
+    "word": "towards",
+    "chunk": "step towards fluency",
+    "translationFr": "vers / en direction de",
+    "phonetic": "/tɔːrdz/",
+    "category": "prepositions",
+    "level": "B1",
+    "examples": [
+      "They walked towards the harbour after lunch.",
+      "Turn the panel towards the afternoon sun.",
+      "They walked towards the station together."
+    ]
+  },
+  {
+    "id": "w304",
+    "word": "except",
+    "chunk": "every day except Sunday",
+    "translationFr": "sauf / à l’exception de",
+    "phonetic": "/ɪkˈsept/",
+    "category": "prepositions",
+    "level": "A2",
+    "examples": [
+      "The museum is open every day except Monday.",
+      "All sensors booted cleanly except node four.",
+      "The lab is quiet except for one cooling fan."
+    ]
+  },
+  {
+    "id": "w305",
+    "word": "breeze",
+    "chunk": "cool morning breeze",
+    "translationFr": "brise / vent léger",
+    "phonetic": "/briːz/",
+    "category": "nature",
+    "level": "B1",
+    "examples": [
+      "A cool breeze blew across the campus courtyard.",
+      "Open the window to let in a fresh breeze.",
+      "After a long walk, the path down the hill felt like a breeze."
+    ]
+  },
+  {
+    "id": "w306",
+    "word": "climate",
+    "chunk": "mild coastal climate",
+    "translationFr": "climat",
+    "phonetic": "/ˈklaɪmət/",
+    "category": "nature",
+    "level": "B1",
+    "examples": [
+      "Outdoor electronics must survive a humid climate.",
+      "Sensors track subtle changes in local climate.",
+      "We enjoy a mild climate for cycling here."
+    ]
+  },
+  {
+    "id": "w307",
+    "word": "dawn",
+    "chunk": "wake up at dawn",
+    "translationFr": "aube / lever du jour",
+    "phonetic": "/dɔːn/",
+    "category": "nature",
+    "level": "B1",
+    "examples": [
+      "The fishermen left the harbour at dawn.",
+      "Birds started singing just before dawn.",
+      "Solar panels wake the sensor up at dawn."
+    ]
+  },
+  {
+    "id": "w308",
+    "word": "energy",
+    "chunk": "save solar energy",
+    "translationFr": "énergie",
+    "phonetic": "/ˈenərdʒi/",
+    "category": "nature",
+    "level": "A2",
+    "examples": [
+      "Morning sessions capture your highest mental energy.",
+      "Solar cells harvest energy even under thin clouds.",
+      "Speak with clear energy—your brain remembers better!"
+    ]
+  },
+  {
+    "id": "w309",
+    "word": "field",
+    "chunk": "field test outside",
+    "translationFr": "champ / terrain",
+    "phonetic": "/fiːld/",
+    "category": "nature",
+    "level": "A2",
+    "examples": [
+      "Take the prototype out for a real field test.",
+      "Wildflowers covered the field beside the river.",
+      "Which field of engineering interests you most?"
+    ]
+  },
+  {
+    "id": "w310",
+    "word": "fog",
+    "chunk": "morning fog near the river",
+    "translationFr": "brouillard",
+    "phonetic": "/fɒɡ/",
+    "category": "nature",
+    "level": "B1",
+    "examples": [
+      "Thick morning fog slowed highway traffic today.",
+      "Heavy fog slightly weakens high-frequency links.",
+      "By ten o’clock the river fog cleared completely."
+    ]
+  },
+  {
+    "id": "w311",
+    "word": "heat",
+    "chunk": "handle summer heat",
+    "translationFr": "chaleur",
+    "phonetic": "/hiːt/",
+    "category": "nature",
+    "level": "A2",
+    "examples": [
+      "Check whether the voltage regulator produces excess heat.",
+      "Drink plenty of water in summer heat.",
+      "Open the window to let out workshop heat."
+    ]
+  },
+  {
+    "id": "w312",
+    "word": "hill",
+    "chunk": "climb the steep hill",
+    "translationFr": "colline",
+    "phonetic": "/hɪl/",
+    "category": "nature",
+    "level": "A1",
+    "examples": [
+      "Place the relay gateway on top of the hill.",
+      "Cycling up the steep hill builds leg strength.",
+      "We watched sunset from a quiet green hill."
+    ]
+  },
+  {
+    "id": "w313",
+    "word": "landscape",
+    "chunk": "mountain landscape",
+    "translationFr": "paysage",
+    "phonetic": "/ˈlændskeɪp/",
+    "category": "nature",
+    "level": "B1",
+    "examples": [
+      "The train passed through a stunning green landscape.",
+      "Tall hills shape radio coverage across the landscape.",
+      "Take ten seconds to enjoy the morning landscape."
+    ]
+  },
+  {
+    "id": "w314",
+    "word": "leaf",
+    "chunk": "under the green leaf",
+    "translationFr": "feuille (arbre)",
+    "phonetic": "/liːf/",
+    "category": "nature",
+    "level": "A2",
+    "examples": [
+      "Tiny insects hid beneath a wet leaf.",
+      "In autumn, every golden leaf drops onto the path.",
+      "Moisture on a leaf can reflect high-frequency waves."
+    ]
+  },
+  {
+    "id": "w315",
+    "word": "lightning",
+    "chunk": "protect against lightning",
+    "translationFr": "foudre / éclair",
+    "phonetic": "/ˈlaɪtnɪŋ/",
+    "category": "nature",
+    "level": "B1",
+    "examples": [
+      "Install surge protection on roof antennas for lightning.",
+      "Bright lightning lit up the dark clouds.",
+      "The storm passed with loud thunder and lightning."
+    ]
+  },
+  {
+    "id": "w316",
+    "word": "mountain",
+    "chunk": "above the mountain ridge",
+    "translationFr": "montagne",
+    "phonetic": "/ˈmaʊntɪn/",
+    "category": "nature",
+    "level": "A1",
+    "examples": [
+      "Weather stations send data from the mountain peak.",
+      "Hiking in the mountain air clears your head.",
+      "Snow stayed on the mountain until late May."
+    ]
+  },
+  {
+    "id": "w317",
+    "word": "sunlight",
+    "chunk": "charge in direct sunlight",
+    "translationFr": "lumière du soleil",
+    "phonetic": "/ˈsʌnlaɪt/",
+    "category": "nature",
+    "level": "A2",
+    "examples": [
+      "Two hours of sunlight fully recharge the node.",
+      "Bright sunlight made the laptop screen hard to read.",
+      "Morning sunlight wakes up your brain naturally."
+    ]
+  },
+  {
+    "id": "w318",
+    "word": "wind",
+    "chunk": "strong coastal wind",
+    "translationFr": "vent",
+    "phonetic": "/wɪnd/",
+    "category": "nature",
+    "level": "A1",
+    "examples": [
+      "Mount the outdoor antenna firmly against strong wind.",
+      "Listen to the wind moving through the pine trees.",
+      "Tail wind helped us finish our bike ride early."
+    ]
+  },
+  {
+    "id": "w319",
+    "word": "address",
+    "chunk": "address the root cause",
+    "translationFr": "adresse / traiter (un problème)",
+    "phonetic": "/əˈdres/",
+    "category": "city",
+    "level": "B1",
+    "examples": [
+      "We must address the root cause of packet drops.",
+      "Double-check the shipping address before ordering.",
+      "How would you address a client complaint politely?"
+    ]
+  },
+  {
+    "id": "w320",
+    "word": "advice",
+    "chunk": "follow Jarvis’s advice",
+    "translationFr": "conseil (indénombrable)",
+    "phonetic": "/ədˈvaɪs/",
+    "category": "daily-life",
+    "level": "A2",
+    "examples": [
+      "Remember: \"advice\" is uncountable — never say \"an advice\"!",
+      "Give one piece of practical advice to a beginner.",
+      "Following daily advice saved me hours of confusion."
+    ]
+  },
+  {
+    "id": "w321",
+    "word": "answer",
+    "chunk": "give a quick answer",
+    "translationFr": "réponse / répondre",
+    "phonetic": "/ˈænsər/",
+    "category": "daily-life",
+    "level": "A1",
+    "examples": [
+      "Give a short, clear answer inside twelve seconds.",
+      "Check whether your answer used the target verb.",
+      "She knew the right answer immediately."
+    ]
+  },
+  {
+    "id": "w322",
+    "word": "balance",
+    "chunk": "work-life balance",
+    "translationFr": "équilibre",
+    "phonetic": "/ˈbæləns/",
+    "category": "daily-life",
+    "level": "B1",
+    "examples": [
+      "A healthy work-life balance leaves time for family and friends.",
+      "Find the right balance between accuracy and speed.",
+      "Good batteries need proper cell balance."
+    ]
+  },
+  {
+    "id": "w323",
+    "word": "challenge",
+    "chunk": "welcome a speaking challenge",
+    "translationFr": "défi / difficulté",
+    "phonetic": "/ˈtʃælɪndʒ/",
+    "category": "daily-life",
+    "level": "B1",
+    "examples": [
+      "Turn natural-speed listening into a fun daily challenge.",
+      "Our biggest challenge was battery life in freezing weather.",
+      "Finishing the steep hike was a real challenge."
+    ]
+  },
+  {
+    "id": "w324",
+    "word": "detail",
+    "chunk": "pay attention to every detail",
+    "translationFr": "détail",
+    "phonetic": "/ˈdiːteɪl/",
+    "category": "daily-life",
+    "level": "A2",
+    "examples": [
+      "Do not freeze over tiny details—keep the sentence moving.",
+      "Read every wiring detail on page four.",
+      "Explain your idea with one concrete detail."
+    ]
+  },
+  {
+    "id": "w325",
+    "word": "experience",
+    "chunk": "real-world experience",
+    "translationFr": "expérience",
+    "phonetic": "/ɪkˈspɪriəns/",
+    "category": "daily-life",
+    "level": "B1",
+    "examples": [
+      "She gained valuable experience while working at the hotel.",
+      "She gained solid lab experience during her internship.",
+      "Share one helpful travel experience in English."
+    ]
+  },
+  {
+    "id": "w326",
+    "word": "reason",
+    "chunk": "give a clear reason",
+    "translationFr": "raison / motif",
+    "phonetic": "/ˈriːzən/",
+    "category": "daily-life",
+    "level": "A2",
+    "examples": [
+      "Give one clear reason using \"because\" or \"since\".",
+      "What was the main reason for the firmware crash?",
+      "They cancelled the trip for a good reason."
+    ]
+  },
+  {
+    "id": "w327",
+    "word": "solution",
+    "chunk": "simple practical solution",
+    "translationFr": "solution",
+    "phonetic": "/səˈluːʃən/",
+    "category": "work",
+    "level": "A2",
+    "examples": [
+      "Often the simplest solution works best in hardware.",
+      "Explain your solution in two clear sentences.",
+      "Adding a local buffer was a smart solution."
+    ]
+  },
+  {
+    "id": "w328",
+    "word": "thought",
+    "chunk": "organize your thoughts",
+    "translationFr": "pensée / idée",
+    "phonetic": "/θɔːt/",
+    "category": "daily-life",
+    "level": "B1",
+    "examples": [
+      "Express one clear thought per sentence.",
+      "Thank you for sharing that thoughtful point.",
+      "At first thought, it looked hard—yet it took five minutes."
+    ]
+  },
+  {
+    "id": "w329",
+    "word": "fox",
+    "chunk": "quick as a fox",
+    "translationFr": "renard",
+    "phonetic": "/fɑːks/",
+    "category": "animals",
+    "level": "A2",
+    "examples": [
+      "A red fox crossed the quiet campus path at dawn.",
+      "Our motion sensor spotted a fox near the garden fence.",
+      "Stay sharp and quick like a fox on sprint drills."
+    ]
+  },
+  {
+    "id": "w330",
+    "word": "hawk",
+    "chunk": "watch like a hawk",
+    "translationFr": "faucon",
+    "phonetic": "/hɔːk/",
+    "category": "animals",
+    "level": "B1",
+    "examples": [
+      "Watch small verb endings like a hawk.",
+      "A hawk circled silently above the open field.",
+      "Good reviewers inspect pull requests like a hawk."
+    ]
+  },
+  {
+    "id": "w331",
+    "word": "salmon",
+    "chunk": "swim upstream like salmon",
+    "translationFr": "saumon",
+    "phonetic": "/ˈsæmən/",
+    "category": "animals",
+    "level": "B1",
+    "examples": [
+      "Notice the silent \"l\" when pronouncing \"salmon\"!",
+      "Wild salmon swim upstream back to clear rivers.",
+      "We cooked fresh salmon with lemon for dinner."
+    ]
+  },
+  {
+    "id": "w332",
+    "word": "whale",
+    "chunk": "deep ocean whale",
+    "translationFr": "baleine",
+    "phonetic": "/weɪl/",
+    "category": "animals",
+    "level": "A2",
+    "examples": [
+      "Acoustic buoys track whale calls across the ocean.",
+      "A whale surfaced quietly beside the research boat.",
+      "We had a whale of a time at the robotics fair!"
+    ]
+  }
+]

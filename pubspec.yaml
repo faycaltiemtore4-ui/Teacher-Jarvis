@@ -1,0 +1,40 @@
+name: teacher_jarvis
+description: Application d'apprentissage de l'anglais en 90 jours (A2 -> B1) avec répétition espacée SM-2, Mode Engagement natif, Réveil d'engagement et tuteur IA Jarvis.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  alarm: ^4.1.1
+  flutter_tts: ^4.2.0
+  speech_to_text: ^7.0.0
+  flutter_local_notifications: ^18.0.1
+  permission_handler: ^11.3.1
+  http: ^1.2.2
+  file_picker: '>=10.3.3 <10.3.9'
+  share_plus: ^10.1.3
+  shared_preferences: ^2.3.3
+  audioplayers: ^6.1.0
+  timezone: ^0.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/level-test.json
+    - assets/content/words.json
+    - assets/content/days-core.json
+    - assets/content/french-traps.json
+    - assets/content/comprehension.json
+    - assets/audio/fallback_alarm.mp3
